@@ -8726,7 +8726,7 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 ! - - - https://123av.com/ - 커버 이미지 안보임
 ! - - - https://sextb.net/ - f4scdn.com - 영상 재생 불가로 해제 - https://f4scdn.com/api/play/01a104e6-9f55-7a1c-a423-225b31c026e9?ab=0&ad=0&r=https%3A%2F%2Fsextb.net%2F
 @@^ad^*/cover.jpg
-@@^ad^$domain=avsee.is|linkareer.com|auction.co.kr|www.nate.com|weekly.donga.com|github.com|etoland.co.kr|f4scdn.com|point.pay.naver.com
+@@^ad^$domain=avsee.is|linkareer.com|auction.co.kr|www.nate.com|weekly.donga.com|github.com|etoland.co.kr|f4scdn.com|pay.naver.com
 !
 !
 ! 치지직
@@ -8848,11 +8848,11 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 ! - 예외 - https://github.com/ - AD-를 쓰는 주소가 있을때 페이지 로딩에 문제 발생
 ! - https://outstanding.kr/ - 오른쪽 내용이 안보임
 ! - https://www.coupang.com/
-! - https://point.pay.naver.com/
+! - https://pay.naver.com/
 ! - 예외
 ! - - - - 다모앙 - 새로고침 유발 - https://static.damoang.net/releases/sha-c5a7c05-pdb58191/_app/immutable/assets/ad-slot.2BkAA2Ny.css
 @@^ad-$css
-@@^ad-$domain=github.com|outstanding.kr|coupang.com|tiktok.com|youtube.com|point.pay.naver.com
+@@^ad-$domain=github.com|outstanding.kr|coupang.com|tiktok.com|youtube.com|pay.naver.com
 @@^ad-block
 !@@/ad-$domain=github.com|outstanding.kr|coupang.com|tiktok.com
 !
