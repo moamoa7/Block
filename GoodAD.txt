@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261129
+! Version: 20261130
 !
 !
 !
@@ -4381,7 +4381,7 @@ bunny-video.com##+js(set-constant, TVP_CONFIG.banner, undefined)
 ![$domain=/^tvchak\d+\.com$/]##[class*="popup_mdd" i]
 ![$domain=/^tvchak\d*\./]##[class*="popup_mdd" i]
 ! - 상단 배너 - (보증 어찌구~) 포함
-! - - - 후후티비 (https://hi.hoohootv483.xyz/)
+! - - - 후후티비 (https://jw.hoohootv483.xyz/)
 !/tvchak/##[class*="card"]:has(> style)
 !##[class*="border-shadow"]:has(> style) - 타 사이트(https://noonnu.cc/)에서 차단 발생하여 개별로 아래와 같이 변경
 !/tvchak/##[class*="border"]:has(> style)
@@ -4419,7 +4419,7 @@ bunny-video.com##+js(set-constant, TVP_CONFIG.banner, undefined)
 ! 티비위키 (https://tvwiki24.com/) - 이 사이트는 영상재생이 직접적으로 없음
 !
 !
-! 후후티비 (https://telegra.ph/후후티비-최신-주소-09-03)  (https://hi.hoohootv483.xyz/)
+! 후후티비 (https://telegra.ph/후후티비-최신-주소-09-03)  (https://jw.hoohootv483.xyz/)
 ! - 배너 빈 공간 - ##[style]:has([target] img)는 메인 배너에만 적용되고 개별 목록내 배너에는 적용이 안되서 필요함
 ![$domain=/^([a-z0-9-]+\.)?hoohootv\d+\.xyz$/]###img_row_container
 !/hoohootv/###img_row_container
@@ -5080,7 +5080,7 @@ avsee.is#@#.tabs
 ! - 영상 클릭안되는거 해결 (uBlock filters – Ads)
 !streamtape.*##.play-overlay
 ! - 광고성 오버레이·요소들을 숨기는 코스메틱 필터
-! - - - 후후티비 (https://hi.hoohootv483.xyz/)
+! - - - 후후티비 (https://jw.hoohootv483.xyz/)
 ! - - - https://supjav.com/
 ! - - - https://sextb.net/
 ##[class*="ad-placement"]
@@ -5438,6 +5438,9 @@ jpporn.net#@#[class="textwidget" i][class^="textwidget" i] [target*="blank"] img
 !|metrics-bunny.net^
 ! - - - /plugins/wps-disclaimer/public/assets/js/disclaimer.js
 /plugins/wps-disclaimer/public/assets/js/disclaimer.js
+!
+!
+! AV쏘걸 (https://t.me/s/avsogirlinfo) (https://쏘걸평생주소.com/) (https://avsogirl1.com/)
 !
 !
 ! 딸플릭스 (https://kr.딸플릭스.net/) (https://kr16.ddal.xyz/) - 접속 불가
@@ -6251,7 +6254,7 @@ javmov.com##.spot
 !##[id*="agecheck" i]
 !
 !
-! AV핫걸 (https://avhotgirl.top/)
+! AV핫걸 (https://avhotgirl.top/) -접속 불가
 ! -오른쪽 상단 배너
 !##.happy-header
 ! -오른쪽 배너 공간
@@ -7793,6 +7796,8 @@ rou.video##.max-md\:col-span-full
 ! - - - - - https://red52.kr/cdn-cgi/trace
 ! - - - https://apkmody.com/
 ! - - - - https://apkmody.com/cdn-cgi/trace
+! - - - https://avsogirl1.com/
+! - - - - - https://avsogirl1.com/cdn-cgi/trace
 /cdn-cgi/trace^$xhr
 !
 !
@@ -9807,6 +9812,7 @@ _ad^
 !
 !
 ! - 밍키넷 (https://mingky22.com/) - https://mingky22.com/api/line-ads // 영상 하단 배너 2개 - 추천 모든사이트 및 비아그라
+! - AV쏘걸 (avsogirl1.com)
 -ads^
 !
 !
