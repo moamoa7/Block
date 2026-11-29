@@ -7004,7 +7004,7 @@ of996.com##[class*="-fixed-" i]
 ! - - - https://www.reddit.com/ - 상단 타이틀이 사라지므로 광역 금지
 !pandalive.co.kr##.pointer-events-auto
 ! - 로그인시 영상에 아이디 돌아다니는거 삭제
-!##[id="watermark" i]
+##[id="watermark" i]
 ! - 시청 페이지에서는 회원가입팝업 안뜨게 / 회원가입이나 로그인은 메인 페이지에서
 ! - - - ublock
 !pandalive.co.kr##:matches-path(/play) [class*="pointer-events-auto"]
