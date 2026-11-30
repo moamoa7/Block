@@ -2997,9 +2997,22 @@ t.hi098123.com#$#.tabad { top: -100px !important; }
 dschool.co.kr##[id*="lean_overlay" i]
 !
 !
+! 잡코리아 (https://www.jobkorea.co.kr/)
+@@||jobkorea.co.kr^$generichide
+!
+!
 ! 사람인 (https://www.saramin.co.kr/)
+@@||saramin.co.kr^$generichide
 ! - 일부 해제 - 사이트 구동 안됨
-saramin.co.kr#@#[class*="banner" i]
+!saramin.co.kr#@#[class*="banner" i]
+!
+!
+! 인쿠르트 (https://www.incruit.com/)
+@@||incruit.com^$generichide,script
+!
+!
+! 잡플래너 (https://www.jobplanet.co.kr/)
+@@||jobplanet.co.kr^$generichide
 !
 !
 ! 위키트리 (https://www.wikitree.co.kr/)
@@ -3285,12 +3298,13 @@ mmzone.co.kr##.index-support-placement
 !
 !
 ! 링커리어 (https://linkareer.com/)
+@@||linkareer.com^$generichide
 ! - 돌아가는 배너
 !linkareer.com##[class*="banner" i]:has([class="hotline-item-image"])
 ! - 팝업 차단으로 스크롤 잠금 해제
 !linkareer.com##html,body:style(overflow: auto !important;)
 ! - 인기 공고
-linkareer.com##[class*="PopularActivity" i]
+!linkareer.com##[class*="PopularActivity" i]
 !
 !
 ! https://www.similarweb.com/
@@ -8646,7 +8660,7 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 ! - 티빙 - https://event.hackle.io/api/v2/w/n4lZZO5UDASZFT4QicpEgfjwSCaiJWu4/events
 ||event.
 ! - 예외 - https://esports.sooplive.com/
-@@||event.$domain=esports.sooplive.com|jejuair.net|mynamuhbegin.com|ohou.se
+@@||event.$domain=esports.sooplive.com|jejuair.net|mynamuhbegin.com|ohou.se|jobplanet.co.kr|incruit.com
 !
 !
 *-ad*:not(-ad-)
@@ -8745,7 +8759,7 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 ! - - - https://123av.com/ - 커버 이미지 안보임
 ! - - - https://sextb.net/ - f4scdn.com - 영상 재생 불가로 해제 - https://f4scdn.com/api/play/01a104e6-9f55-7a1c-a423-225b31c026e9?ab=0&ad=0&r=https%3A%2F%2Fsextb.net%2F
 @@^ad^*/cover.jpg
-@@^ad^$domain=avsee.is|linkareer.com|auction.co.kr|www.nate.com|weekly.donga.com|github.com|etoland.co.kr|f4scdn.com|pay.naver.com
+@@^ad^$domain=avsee.is|linkareer.com|auction.co.kr|www.nate.com|weekly.donga.com|github.com|etoland.co.kr|f4scdn.com|pay.naver.com|incruit.com
 !
 !
 ! 치지직
@@ -8967,7 +8981,7 @@ ohmynews.com#@#[class*="sponsor" i]:not(body):not(html):not(main)
 ! 트위치 - https://extensions-discovery-images.twitch.tv/d4uvtfdr04uq6raoenvj7m86gdk16v/2.2.41/logo9ddb9aba-c647-4e34-900e-7b488d158a00
 !@@^extension$image
 ! - 예외 - sukebei.nyaa.si - 픽팍으로의 연결 차단 방지
-@@^extension$domain=sukebei.nyaa.si|bmw.co.kr
+@@^extension$domain=sukebei.nyaa.si|bmw.co.kr|linkareer.com
 !
 !
 !
