@@ -1,7 +1,7 @@
 ! Title: 애드가드 갤러리 필터
 ! Description: AdGuard, uBlock Origin, wBlock, Unicorn Pro, Brave Shields의 오차단 및 남은 광고와 안티 애드블록을 해결합니다.
-! Version: 2026.11.29.3
-! TimeUpdated: 2026-11-29T12:52:45+00:00
+! Version: 2026.12.01.0
+! TimeUpdated: 2026-12-01T02:15:36+00:00
 ! Expires: 6 hours (update frequency)
 ! Homepage: https://m.dcinside.com/gallog/cent8649
 
@@ -258,7 +258,6 @@ pay.naver.com##div[class^='BottomAds_article']
 peterpanz.com###simplePhoneLogin[href^="https://sepay.org"]
 pixiv.net##div.banner-ad-footer-scale
 pizzaalvolo.co.kr##div[style="width: 100%; max-width: 340px; height: 55px; min-height: 55px; margin: auto; background-color: rgb(249, 66, 58); flex-direction: row; justify-content: center; gap: 10px; align-items: center; border-radius: 30px;"]
-postshare.co.kr##div:has(> a > img[src*="/images/banner/"])
 postype.com##div.MuiBox-root:has(> [data-sentry-component="RecommendFeedGoogleAd"])
 postype.com##div[data-sentry-component="FeedGoogleAd"]
 pping.kr##div.curation_box > div.adv
@@ -424,7 +423,6 @@ m.fmkorea.com##script ~ div.bd_mobile.bd:matches-css(margin: /[0-5]px [0-5]px/):
 m.fmkorea.com##section.fmWidgetStyle2019.bd_mobile.bd:matches-css(margin: /[0-5]px [0-5]px/):matches-css(padding: /[0-5]px/):remove()
 namu.wiki##div:has(img[data-doc]:not([data-doc^="/jump/"]):not([data-doc^="/w/"])):not(:has([id])), div:has(> div[id]:empty:only-child)
 oraksil.cc##+js(acis, onload, showAdblockMessage)
-postshare.co.kr##+js(set-cookie, ad_unlocked_timer_final_v2, true)
 ridy.kr##div[aria-labelledby="adblock-banner-title"]
 shipdago.com##+js(nostif, adsbygoogle-status)
 shipdago.com##+js(set-attr, ins.adsbygoogle, data-ad-status, true)
