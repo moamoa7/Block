@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261130
+! Version: 20261201
 !
 !
 !
@@ -4981,7 +4981,7 @@ joatoon-oa.com##.bg-opacity-50
 ! 토렌트와이 (https://www.토와이.xyz/) (https://www.torrentwhy188.xyz/)
 !
 !
-! AVseeTV (https://03.avsee.is/)
+! AVseeTV (https://04.avsee.is/)
 ! - 배너 이미지
 !||avsee.is/imgs/$image
 ! - 메인 배너
@@ -5018,9 +5018,13 @@ joatoon-oa.com##.bg-opacity-50
 ! - 메인 상단
 avsee.is##div.title > div:has([target] img)
 ! - 메인 오른쪽
-avsee.is##div.at-side > div:has([target] img)
+!avsee.is##div.at-side > div:has([target] img)
+! - - - 아래 규칙으로 변경
+avsee.is##div.main-box:has([target] img)
 ! - 기타 상단
-avsee.is###at-main > [target] > img
+!avsee.is###at-main > [target] > img
+! - - - 아래 규칙으로 변경
+avsee.is###at-main > a[href] > img
 ! - 기타 오른쪽 - List-KR의 다른 규칙이 있어 주석 처리
 !!##div.widget-side-box > div:has([target] img)
 ! 공지 게시판내 보증 관련 광고글
@@ -6280,7 +6284,8 @@ javmov.com##.spot
 ! - - - 야스닷컴 (https://yasyadong04.tv/) - 팝업
 ##[id*="-layer" i]
 ! - 예외 - https://ivfree.asia/ - 왼쪽 달력
-ivfree.asia#@#[id*="-layer" i]
+! - 예외 - https://quantpro.co.kr/ - 일부 안보임
+quantpro.co.kr,ivfree.asia#@#[id*="-layer" i]
 ! - 배너 이미지 (대/소문자 구분)
 ! - - - src*='Banner"
 ![$domain=/^kr\d+.mysstv.com/]##[src*='Banner']
@@ -8607,6 +8612,17 @@ getav.net#%#//scriptlet('prevent-window-open')
 ! Platinmods (https://platinmods.com/)
 ! - 개별 화면내 오른쪽 필요없는 공지
 platinmods.com##.notices
+!
+!
+! Katfile  (https://katfile.com/)
+! - 불필요한 하단 내용
+katfile.com##[id="kfMore"]
+!
+!
+! 绅士会所 (https://t.me/s/hentaiclub_official) (https://www.31977604.xyz/) (https://www.sshs.pw/) (https://www.hentaiclub.net/)
+! - 상하 배너 광고
+##[class="visual-slots"]
+
 
 
 
@@ -9079,7 +9095,8 @@ poooo.ml,max.mynamuh.com,nhsec.com,fd2ppv.cc,safe.sur.ly,mail3.nate.com#@#div > 
 !##iframe[style*="z-index: 2147483647"]
 ##iframe[style*="z-index"]
 ! - 예외 - sukebei.nyaa.si - 픽팍으로의 연결 차단 방지
-sukebei.nyaa.si#@#iframe[style*="z-index"]
+! - 예외 - https://frdl.hk/ - 사람 확인창 안보임
+frdl.hk,sukebei.nyaa.si#@#iframe[style*="z-index"]
 !
 !
 !
@@ -9687,7 +9704,7 @@ instiz.net,newduck.net##tr:has([class*="adsbygoogle"])
 !
 !
 !
-! AVsee.tv (https://03.avsee.is/)
+! AVsee.tv
 ! 씨네스트 (https://cineaste.co.kr/)
 ! 뉴토끼 / 마나토끼 / 북토끼
 ! 코무비 (https://k06.kormovie.com/)
@@ -9697,7 +9714,7 @@ instiz.net,newduck.net##tr:has([class*="adsbygoogle"])
 ##.h10
 !
 !
-! AVsee.tv (https://03.avsee.is/)
+! AVsee.tv
 ! 씨네스트 (https://cineaste.co.kr/)
 ! 뉴토끼 / 마나토끼 / 북토끼
 !  코무비 (https://k06.kormovie.com/)
@@ -9745,10 +9762,11 @@ cineaste.co.kr#@#.h30
 ! - - - missav (https://dk370.com/) - 영상 페이지 내 상단 배너
 ! - - - - - https://hatzze.fun/ - hint-slot" 제외
 ! - - - - - https://www.reddit.com/ - loading-slot 제외
-##[class$="-slot" i]:not([class$="hint-slot" i]):not([class$="loading-slot" i])
+! - - - https://quantpro.co.kr/ - news-list 제외
+##[class$="-slot" i]:not([class$="hint-slot" i]):not([class$="loading-slot" i]):not([class$="news-list" i])
 ! - 예외
 ! - - - https://www.mmzone.co.kr/ - 메인 상단 이미지 삭제됨
-mmzone.co.kr#@#[class$="-slot" i]
+mmzone.co.kr#@#[class$="-slot" i]:not([class$="hint-slot" i]):not([class$="loading-slot" i]):not([class$="news-list" i])
 !
 !
 !
@@ -9850,6 +9868,7 @@ _ad^
 !
 !
 !
+! https://04.avsee.is/ - 메인 오른쪽 이미지만
 ! https://stockeasy.intellio.kr/
 ##[target*="blank"][rel*="sponsored"]
 
