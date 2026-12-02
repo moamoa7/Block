@@ -9218,14 +9218,15 @@ teescanner.com#@#div[style*="banner" i]:not(body):not(html):not(main)
 ! 치지직 (https://chzzk.naver.com/)
 ! 데일리팜 (https://dailypharm.com/) - :not([class*="adver_banner" i])
 ! https://www.clien.net/ - 댓글 및 검색 제외  :not([class*="comment" i]):not([class*="search" i])
-##[class*="_banner" i]:not(body):not(html):not(main):not([class*="_banners" i]):not([class*="_banner_" i]):not([alt="logo" i]):not([class*="adver_banner" i]):not([class*="comment" i]):not([class*="search" i])
+! https://n.news.naver.com/ - :not([class*="channel_banner" i])
+##[class*="_banner" i]:not(body):not(html):not(main):not([class*="_banners" i]):not([class*="_banner_" i]):not([alt="logo" i]):not([class*="adver_banner" i]):not([class*="comment" i]):not([class*="search" i]):not([class*="channel_banner" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 ! https://www.clien.net/ - 클리앙 검색 부분 / 댓글
 ! https://search.naver.com/ - 검색 상단 사라짐
 ! 게임조선 (https://gamechosun.co.kr/) - 메인에서 일부 잘림으로 이상해짐
 ! 데일리팜 (https://dailypharm.com/)
-dailypharm.com,gamechosun.co.kr,search.naver.com,clien.net#@#[class*="_banner" i]:not(body):not(html):not(main):not([class*="_banners" i]):not([class*="_banner_" i]):not([alt="logo" i]):not([class*="adver_banner" i]):not([class*="comment" i]):not([class*="search" i])
+dailypharm.com,gamechosun.co.kr,search.naver.com,clien.net#@#[class*="_banner" i]:not(body):not(html):not(main):not([class*="_banners" i]):not([class*="_banner_" i]):not([alt="logo" i]):not([class*="adver_banner" i]):not([class*="comment" i]):not([class*="search" i]):not([class*="channel_banner" i])
 !
 ! - 주소 변경이나 사라질  가능성이 높은 도메인들
 !
@@ -9242,7 +9243,7 @@ dailypharm.com,gamechosun.co.kr,search.naver.com,clien.net#@#[class*="_banner" i
 !
 !
 !
-##[class*="_banner_" i]:not(body):not(html):not(main):not([class*="_banner" i]):not([class*="news" i]):not([class*="channel_banner_" i]):not([class*="__banner_" i])
+##[class*="_banner_" i]:not(body):not(html):not(main):not([class*="news" i]):not([class*="_channel_banner_" i]):not([class*="__banner_" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 ! 만개의 레시피 (https://m.10000recipe.com/]
@@ -9376,7 +9377,8 @@ conan-tv.com,linkareer.com,pedia.watcha.com##[class*="banner" i]
 !
 !
 !
-##[id*="banner" i]:not(body):not(html):not(main):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="logo" i])
+! https://n.news.naver.com/ - :not([id*="channelbanner" i])
+##[id*="banner" i]:not(body):not(html):not(main):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="logo" i]):not([id*="channelbanner" i])
 ! - nid.naver.com - 멤버쉽 결제시 나오는 화면 안보임
 !nid.naver.com#@#[id*="banner" i]:not(body):not(html):not(main):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="logo" i])
 !
