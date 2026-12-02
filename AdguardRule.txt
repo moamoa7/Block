@@ -4,7 +4,7 @@
 ! Title: AdguardRule
 ! Description: Personal Adguard Bad List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261130
+! Version: 20261202
 !
 !
 !!! 애드가드 오류 및 앱 관련 내용만 작성
@@ -44,8 +44,8 @@
 @@||dcinside.com^$stealth=dpi|push
 @@||deobseog.com^$stealth=push
 @@||donga.com^$stealth=dpi
-@@||eden-chat.com^$stealth=push
 @@||facebook.com^$stealth=push
+@@||fanbinit.us^$stealth=dpi
 @@||finnq.com^$stealth=dpi
 @@||giggleus.com^$stealth=dpi
 @@||google*.$stealth=dpi|push
