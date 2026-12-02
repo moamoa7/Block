@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261201
+! Version: 20261202
 !
 !
 !
@@ -57,6 +57,12 @@
 !linkareer.com,cgv.co.kr#$#html, body { pointer-events: auto !important; overflow: auto !important; }
 !itworld.co.kr,noonnu.cc,lolchess.gg,kr-weathernews.com,lineup11.net,linkareer.com,svrforum.com,issuya.com,tistory.com,cgv.co.kr,joongang.co.kr##html, body:style(overflow: auto !important; overflow-y: auto !important; position: static !important; height: auto !important;)
 lineup11.net,cgv.co.kr##html, body:style(overflow: auto !important; overflow-y: auto !important; position: static !important; height: auto !important;)
+!
+!
+!
+! - 이미지 보호 기능을 적용하는 CSS 클래스를 제거
+! - 이미지 우클릭 제한 해제 / 이미지 드래그 제한 해제 / 이미지 선택이나 복사를 방해하는 CSS 효과 제거
+*##section:remove-class(image-copy-protection)
 !
 !
 !
@@ -4236,6 +4242,13 @@ iherb.com###truste-consent-track
 !
 ! 오늘의 집 (https://ohou.se/)
 @@||ohou.se^$generichide
+!
+!
+! 올리브영 (https://www.oliveyoung.co.kr/)
+@@||oliveyoung.co.kr^$generichide
+! - 규칙 오작동으로 인한 규칙 수정 (Legitimate URL Shortener (Optimized))
+$removeparam=cuid,domain=~dynamicyield.com,badfilter
+$removeparam=cuid,domain=~dynamicyield.com|~oliveyoung.co.kr
 !
 !
 ! AVScan (https://avscan.cc/)
