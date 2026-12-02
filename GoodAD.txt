@@ -1341,7 +1341,7 @@ mlbpark.donga.com##.btn_top01
 ! - ||content-loader.com^ 해제 (사이트 깨짐) ( RK’s ZeroHosts — Network Filters 필터 차단 해제 )
 !@@||content-loader.com^
 ! - 게시물 하단 핫딜 광고 배너 (모바일)
-##[class*="hotdeal_"]
+##.hotdeal_row
 !
 !
 ! 루리웹 (https://www.ruliweb.com/)
