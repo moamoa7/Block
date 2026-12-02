@@ -1200,6 +1200,7 @@ etoland.co.kr#%#//scriptlet('prevent-window-open')
 !||openxcdn.net^
 ! 팝업 차단
 ||coupang.com^$popup,domain=etoland.co.kr
+||toss.shopping^$popup,domain=etoland.co.kr
 ||etoland.co.kr/b/hotdeal/list^$popup,domain=etoland.co.kr
 !
 !
@@ -4249,6 +4250,10 @@ iherb.com###truste-consent-track
 ! - 규칙 오작동으로 인한 규칙 수정 (Legitimate URL Shortener (Optimized))
 $removeparam=cuid,domain=~dynamicyield.com,badfilter
 $removeparam=cuid,domain=~dynamicyield.com|~oliveyoung.co.kr
+!
+!
+! 충주씨샵 (https://chungjuc.com/)
+@@||chungjuc.com^$generichide
 !
 !
 ! AVScan (https://avscan.cc/)
