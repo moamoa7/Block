@@ -9242,13 +9242,13 @@ dailypharm.com,gamechosun.co.kr,search.naver.com,clien.net#@#[class*="_banner" i
 !
 !
 !
-##[class*="_banner_" i]:not(body):not(html):not(main):not([class*="news" i]):not([class*="__banner_" i])
+##[class*="_banner_" i]:not(body):not(html):not(main):not([class*="_banner" i]):not([class*="news" i]):not([class*="channel_banner_" i]):not([class*="__banner_" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 ! 만개의 레시피 (https://m.10000recipe.com/]
 ! 데일리팜 (https://dailypharm.com/)
 ! 주소팡 (https://jusopang.net/)
-jusopang.net,dailypharm.com,10000recipe.com#@#[class*="_banner_" i]:not(body):not(html):not(main):not([class*="news" i]):not([class*="__banner_" i])
+jusopang.net,dailypharm.com,10000recipe.com#@#[class*="_banner_" i]:not(body):not(html):not(main):not([class*="_banner" i]):not([class*="news" i]):not([class*="channel_banner_" i]):not([class*="__banner_" i])
 !
 ! - 주소 변경이나 사라질  가능성이 높은 도메인들
 !
@@ -9541,7 +9541,7 @@ chicle.oshizi.com#@#[class^="ad-" i]:not(body):not(html):not(main):not([class^="
 ! 웃긴대학 (https://m.humoruniv.com/) - 일부 아이콘 사라짐 방지 - class="ad_bri"
 ! 뽐뿌 (https://www.ppomppu.co.kr/) - ad_slot 제외
 ! https://kr48.topgirl.co/ - class="ad_banner"
-##[class^="ad_" i]:not(body):not(html):not(main):not([class^="ad_bri" i]):not([class^="ad_slot" i]):not([class="ad_banner" i])
+##[class^="ad_" i]:not(body):not(html):not(main):not([class*="ad_" i]):not([class^="ad_bri" i]):not([class^="ad_slot" i]):not([class="ad_banner" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 !
