@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261203
+! Version: 20261204
 !
 !
 !
@@ -544,6 +544,7 @@ map.naver.com##[class*="promotion"]
 !
 !
 ! 네이버 부동산 (https://fin.land.naver.com/)
+@@||land.naver.com^$generichide
 ! - 기타 (EasyPrivacy)
 ! - - - 11번가
 ! - - - - https://search-sentry-admin.11stcorp.com/api/9/envelope/?sentry_version=7&sentry_key=521bfbafac263e9f9785dac5c28511d7&sentry_client=sentry.javascript.react%2F10.48.0
@@ -1148,6 +1149,7 @@ m.fmkorea.com##div>[class]:has(>p)
 !etoland.co.kr##[class="my-4 flex w-full justify-center"]
 !etoland.co.kr##[class="flex justify-center"]
 !etoland.co.kr##.justify-center.w-full
+etoland.co.kr##.has-\[\>\[data-ad-source\=powerplace\]\]\:mt-1
 ! - 게시물 하단 / 댓글 하단 공백 (모바일)
 ! - - - 핫딜 추천 상품 나오는 부분
 etoland.co.kr##[aria-label="토스 추천 상품"]
@@ -4277,6 +4279,30 @@ avscan.cc##.sp-rail
 biz.chosun.com##div[style]:has(> iframe)
 ! - 기사내 이미지 사라짐 방지 - List-KR 규칙 해제
 /^https:\/\/biz\.chosun\.com\/resizer\/v[0-9]+\/[A-Z0-9]+\.[a-z]+\?auth=.+&width=/$domain=biz.chosun.com,header=x-edgeconnect-cache-status,badfilter
+!
+!
+! 호갱노노 (https://hogangnono.com/)
+@@||hogangnono.com^$generichide
+!
+!
+! 아실 (https://asil.kr/)
+@@||asil.kr$generichide
+!
+!
+! 당근 (https://www.daangn.com/)
+@@||daangn.com$generichide
+!
+!
+! 부동산플레닛 (https://www.bdsplanet.com/)
+@@||bdsplanet.com$generichide
+!
+!
+! 부동산 공시가격 알리미 (https://www.realtyprice.kr/)
+@@||realtyprice.kr$generichide
+!
+!
+! KOSIS 국가통계포털 (https://kosis.kr/)
+@@||kosis.kr$generichide
 
 
 
