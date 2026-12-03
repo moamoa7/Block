@@ -60,6 +60,7 @@ lineup11.net,cgv.co.kr##html, body:style(overflow: auto !important; overflow-y: 
 !
 !
 !
+! - 모든 웹사이트에서 우클릭 방지나 이미지 저장 차단 스크립트를 무력
 ! - 이미지 보호 기능을 적용하는 CSS 클래스를 제거
 ! - 이미지 우클릭 제한 해제 / 이미지 드래그 제한 해제 / 이미지 선택이나 복사를 방해하는 CSS 효과 제거
 *##section:remove-class(image-copy-protection)
@@ -4067,7 +4068,8 @@ mksports.co.kr##.bk35
 ! - 예외 - https://tistory.com/ - 본문 안보임
 ! - 예외 - https://socialvalue.kr/ - 기사 본문 안보임
 ! - 예외 - https://theqoo.net/ - 본문 안보임
-theqoo.net,socialvalue.kr,tistory.com#@#div>[class]:has(>[class*="adsbygoogle"])
+! - 예외 - https://www.spotvnews.co.kr/ - 본문 안보임
+spotvnews.co.kr,theqoo.net,socialvalue.kr,tistory.com#@#div>[class]:has(>[class*="adsbygoogle"])
 !
 !
 ! KT알파쇼핑 (https://www.kshop.co.kr/)
@@ -8683,6 +8685,7 @@ h-onnano.co##.hon-live-card
 !
 !
 ! https://jjtv.kr/
+! https://toon.at/
 ||ad.*
 ! - 예외 - https://www.ad.co.kr/ - 도메인 자체가 ad.로 시작하는 사이트
 @@||ad.*$domain=ad.co.kr
@@ -8694,10 +8697,6 @@ h-onnano.co##.hon-live-card
 ||ad-*
 ! - 예외 - https://www.auction.co.kr/
 @@||ad-*$domain=auction.co.kr
-!
-!
-! https://toon.at/
-||ad.*
 !
 !
 ! 
@@ -9248,7 +9247,8 @@ teescanner.com#@#div[style*="banner" i]:not(body):not(html):not(main)
 ! https://search.naver.com/ - 검색 상단 사라짐
 ! 게임조선 (https://gamechosun.co.kr/) - 메인에서 일부 잘림으로 이상해짐
 ! 데일리팜 (https://dailypharm.com/)
-dailypharm.com,gamechosun.co.kr,search.naver.com,clien.net#@#[class*="_banner" i]:not(body):not(html):not(main):not([class*="_banners" i]):not([class*="_banner_" i]):not([alt="logo" i]):not([class*="adver_banner" i]):not([class*="comment" i]):not([class*="search" i]):not([class*="channel_banner" i])
+! https://www.spotvnews.co.kr/ - 이유는 알수없으나 기사 제목이 사라짐
+spotvnews.co.kr,dailypharm.com,gamechosun.co.kr,search.naver.com,clien.net#@#[class*="_banner" i]:not(body):not(html):not(main):not([class*="_banners" i]):not([class*="_banner_" i]):not([alt="logo" i]):not([class*="adver_banner" i]):not([class*="comment" i]):not([class*="search" i]):not([class*="channel_banner" i])
 !
 ! - 주소 변경이나 사라질  가능성이 높은 도메인들
 !
