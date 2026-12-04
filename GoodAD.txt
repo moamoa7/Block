@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261204
+! Version: 20261205
 !
 !
 !
@@ -183,7 +183,7 @@ lineup11.net,cgv.co.kr##html, body:style(overflow: auto !important; overflow-y: 
 ! 구글 광고 차단
 !##ins.adsbygoogle - ##[class*="adsby" i]로 대체
 !##[class*="ins.adsbygoogle" i]
-##[class*="adsby" i]
+##[class*="adsby" i]:not([class*="ads" i])
 ! - - - 일부 해제
 ! - - - - - 아이피 위치추적 (https://mylocation.co.kr/)
 ! - - - - - AdBlock, AdGuard 등의 광고차단기가 감지되어 검색기능을 제한합니다 풀기
@@ -1332,7 +1332,7 @@ m.inven.co.kr##.goto_top_arrow
 ! - 오른쪽 핫딜 NOW 배너 (신규)
 mlbpark.donga.com##.hotdeal_now
 ! - 게시물 하단 배너 / 맨 하단 배너
-##.left_cont > div[style]
+mlbpark.donga.com##.left_cont > div[style]
 ! - 댓글 바로 위 텍스트 배너?
 mlbpark.donga.com##.nocnt.items
 ! - 따라다니는 메뉴버튼 (모바일)
@@ -1353,7 +1353,7 @@ mlbpark.donga.com##.btn_top01
 ! - ||content-loader.com^ 해제 (사이트 깨짐) ( RK’s ZeroHosts — Network Filters 필터 차단 해제 )
 !@@||content-loader.com^
 ! - 게시물 하단 핫딜 광고 배너 (모바일)
-##.hotdeal_row
+mlbpark.donga.com##.hotdeal_row
 !
 !
 ! 루리웹 (https://www.ruliweb.com/)
@@ -4069,12 +4069,16 @@ g-enews.com##[class*="clsgenews"]
 ! - 메인 및 기사 빈 공간
 mksports.co.kr##.bk35
 ! - 메인 오른쪽 빈 공간
-##div>[class]:has(>[class*="adsbygoogle"])
+!##div>[class]:has(>[class*="adsbygoogle"])
 ! - 예외 - https://tistory.com/ - 본문 안보임
 ! - 예외 - https://socialvalue.kr/ - 기사 본문 안보임
 ! - 예외 - https://theqoo.net/ - 본문 안보임
 ! - 예외 - https://www.spotvnews.co.kr/ - 본문 안보임
-spotvnews.co.kr,theqoo.net,socialvalue.kr,tistory.com#@#div>[class]:has(>[class*="adsbygoogle"])
+! - 예외 - https://oraksil.cc/ - 본문 안보임
+! - 예외 - https://kkzz.kr/  - 본문 안보임
+!kkzz.kr,oraksil.cc,spotvnews.co.kr,theqoo.net,socialvalue.kr,tistory.com#@#div>[class]:has(>[class*="adsbygoogle"])
+! - - - 너무 많은 예외가 나와서 단독으로 처리하는걸로 변경
+mksports.co.kr##.bn_wrap
 !
 !
 ! KT알파쇼핑 (https://www.kshop.co.kr/)
