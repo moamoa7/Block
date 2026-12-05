@@ -386,6 +386,7 @@ mypikpak.com##.operation-container
 !
 !
 ! 네이버 (https://www.naver.com/)
+@@||*naver.com^$generichide,image,xhr
 ! - 메인 상단 웨일 브라우저 설치 안내
 ! - - - AdGuard Annoyances filter
 !##.banner_top
@@ -402,6 +403,7 @@ mypikpak.com##.operation-container
 ! - 메인 추천/카테크/웹툰~ 내  AD 광고글 빈공간 지우기
 ! - - -  https://www.nzkoreapost.com - 메인 왼쪽 배너
 ##li:has([id*="-ad-"])
+naver.com##li:has([id*="-ad-"])
 ! - 기타
 ! - - - 사용자의 행동을 제한하는 '복사 방지/드래그 방지' 기능을 강제로 무력화
 ! - - - uBlock filters – Annoyances
@@ -450,7 +452,7 @@ m.naver.com##.comp_home_feed
 !
 !
 ! 네이버 (https://nid.naver.com/)
-@@||nid.naver.com^$generichide,image,xhr
+!@@||nid.naver.com^$generichide,image,xhr
 !
 !
 ! 네이버 (https://search.naver.com/)
@@ -471,7 +473,7 @@ papago.naver.com##[class*="badge"]
 !
 !
 ! 네이버 스토어 (https://shopping.naver.com/)
-@@||shopping.naver.com^$generichide,image,xhr
+!@@||shopping.naver.com^$generichide,image,xhr
 ! - 배너
 !##.ad-container
 ! - 광고 1 ( 패션의류 상품 어떠세요? 등)
@@ -499,21 +501,21 @@ naver.com##[class*="product_list"]:has([class*="adMark" i])
 !
 !
 ! 네이버 스토어 (https://snxbest.naver.com/)
-@@||snxbest.naver.com^$generichide,image,xhr
+!@@||snxbest.naver.com^$generichide,image,xhr
 ! - 광고 물품 삭제
 snxbest.naver.com##[class*="card"]:has([class*="advert"])
 !
 !
 ! 네이버+ 사업자몰 (https://biz.shopping.naver.com/)
-@@||biz.shopping.naver.com^$generichide
+!@@||biz.shopping.naver.com^$generichide
 !
 !
 ! 브랜드 네이버 쇼핑 (https://brand.naver.com/)
-@@||brand.naver.com^$generichide
+!@@||brand.naver.com^$generichide
 !
 !
 ! 네이버 쇼핑 라이브 (https://shoppinglive.naver.com/)
-@@||shoppinglive.naver.com^$generichide,image,xhr
+!@@||shoppinglive.naver.com^$generichide,image,xhr
 ! - 팝업
 !##[class*="popupbanner" i]
 !##[class*="popup_banner" i]
@@ -522,7 +524,7 @@ snxbest.naver.com##[class*="card"]:has([class*="advert"])
 !
 !
 ! N플리마켓 (https://fleamarket.naver.com/)
-@@||fleamarket.naver.com^$generichide,xhr
+!@@||fleamarket.naver.com^$generichide,xhr
 !
 !
 ! 네이버 지도 (https://map.naver.com/)
@@ -544,7 +546,7 @@ map.naver.com##[class*="promotion"]
 !
 !
 ! 네이버 부동산 (https://fin.land.naver.com/)
-@@||land.naver.com^$generichide
+!@@||land.naver.com^$generichide
 ! - 기타 (EasyPrivacy)
 ! - - - 11번가
 ! - - - - https://search-sentry-admin.11stcorp.com/api/9/envelope/?sentry_version=7&sentry_key=521bfbafac263e9f9785dac5c28511d7&sentry_client=sentry.javascript.react%2F10.48.0
@@ -573,7 +575,7 @@ m.pann.nate.com##.shopBox
 !
 ! 실시간 방송 도메인 로딩 최적화
 @@||sooplive.com^$generichide
-@@||chzzk.naver.com^$generichide
+!@@||chzzk.naver.com^$generichide
 !@@||twitch.tv^$generichide - EasyList / AdGuard Base filter + EasyList 있어서 제외
 @@||kick.com^$generichide
 @@||pandalive.co.kr^$generichide
@@ -869,6 +871,7 @@ kick.com##.contents > div.z-modal.fixed.bottom-4
 !
 !
 ! 다음 (https://www.daum.net/)
+@@*daum.net^$generichide,image,xhr
 ! - 검색어 입력 전 투데이 버블 숨기기
 daum.net##div#trendKeywordsContainer
 ! - 검색 결과 위쪽 투데이 버블 숨기기
@@ -3948,11 +3951,11 @@ linkbio.co##.lnk-prom-placement
 !
 !
 ! 네이버 페이 증권 (https://stock.naver.com/)
-@@||stock.naver.com^$generichide,xhr
+!@@||stock.naver.com^$generichide,xhr
 !
 !
 ! 다음 증권 (https://finance.daum.net/)
-@@||finance.daum.net^$generichide
+!@@||finance.daum.net^$generichide
 !
 !
 ! Investing.com (https://www.investing.com/)
@@ -4248,7 +4251,7 @@ perplexity.ai##[role="dialog"]
 !
 !
 ! 네이버페이 (https://pay.naver.com/)
-@@||pay.naver.com^$generichide
+!@@||pay.naver.com^$generichide
 !
 !
 ! LG전자 (https://www.lge.co.kr/)
@@ -4310,6 +4313,15 @@ biz.chosun.com##div[style]:has(> iframe)
 !
 ! KOSIS 국가통계포털 (https://kosis.kr/)
 @@||kosis.kr$generichide
+!
+!
+! 트레이더 케빈 (https://www.traderkevin.co.kr/)
+! - 쿠키 팝업
+##[id^="analytics-" i]
+!
+!
+! VIONEX (https://vionexkorea.myshopify.com/)
+@@||*shopify.com$generichide
 
 
 
@@ -7594,7 +7606,7 @@ apkmody.com##.invisible-horizontal-scroll.flex-container-3
 ! - 예외 - https://lec.co.kr/ - 일부 이미지 사라짐
 ! - 예외 - https://dak.gg/ - 일부 이미지 사라짐
 ! - 예외 - https://www.webtoonguide.com/ - 일부 이미지 사라짐
-webtoonguide.com,dak.gg,lec.co.kr,naver.com#@#[target]>div[class*="image"][style]
+webtoonguide.com,dak.gg,lec.co.kr#@#[target]>div[class*="image"][style]
 ! - 배너 공간
 !/^(www\.)?bbtv/###pagetop > div > .el-row
 !/bbtv/###pagetop > div > .el-row
@@ -9281,7 +9293,7 @@ teescanner.com#@#div[style*="banner" i]:not(body):not(html):not(main)
 ! 게임조선 (https://gamechosun.co.kr/) - 메인에서 일부 잘림으로 이상해짐
 ! 데일리팜 (https://dailypharm.com/)
 ! https://www.spotvnews.co.kr/ - 이유는 알수없으나 기사 제목이 사라짐
-spotvnews.co.kr,dailypharm.com,gamechosun.co.kr,search.naver.com,clien.net#@#[class*="_banner" i]:not(body):not(html):not(main):not([class*="_banners" i]):not([class*="_banner_" i]):not([alt="logo" i]):not([class*="adver_banner" i]):not([class*="comment" i]):not([class*="search" i]):not([class*="channel_banner" i])
+spotvnews.co.kr,dailypharm.com,gamechosun.co.kr,clien.net#@#[class*="_banner" i]:not(body):not(html):not(main):not([class*="_banners" i]):not([class*="_banner_" i]):not([alt="logo" i]):not([class*="adver_banner" i]):not([class*="comment" i]):not([class*="search" i]):not([class*="channel_banner" i])
 !
 ! - 주소 변경이나 사라질  가능성이 높은 도메인들
 !
@@ -9311,16 +9323,16 @@ jusopang.net,dailypharm.com,10000recipe.com#@#[class*="_banner_" i]:not(body):no
 !
 !
 ! https://www.wadiz.kr/
-##[class*="banner-" i]:not(body):not(html):not(main):not([class*="-banner-" i])
+##[class*="banner-" i]:not(body):not(html):not(main):not([class*="banner--" i]):not([class*="-banner-" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 ! https://vexfile.com/
 ! https://atlantak.com/
-atlantak.com,vexfile.com#@#[class*="banner-" i]:not(body):not(html):not(main):not([class*="-banner-" i])
+atlantak.com,vexfile.com#@#[class*="banner-" i]:not(body):not(html):not(main):not([class*="banner--" i]):not([class*="-banner-" i])
 !
 ! - 주소 변경이나 사라질  가능성이 높은 도메인들
 ! https://t-browser.com/
-t-browser.com#@#[class*="banner-" i]:not(body):not(html):not(main):not([class*="-banner-" i])
+t-browser.com#@#[class*="banner-" i]:not(body):not(html):not(main):not([class*="banner--" i]):not([class*="-banner-" i])
 !
 !
 !
@@ -9434,8 +9446,6 @@ conan-tv.com,linkareer.com,pedia.watcha.com##[class*="banner" i]
 !
 ! https://n.news.naver.com/ - :not([id*="channelbanner" i])
 ##[id*="banner" i]:not(body):not(html):not(main):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="logo" i]):not([id*="channelbanner" i])
-! - nid.naver.com - 멤버쉽 결제시 나오는 화면 안보임
-!nid.naver.com#@#[id*="banner" i]:not(body):not(html):not(main):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="logo" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 ! https://www.korea.com/ - 본문 안보임
@@ -9575,7 +9585,7 @@ fkhb90.github.io#@#[href*="/ad/" i]
 ##[href*="/ads/" i]
 ! - 예외 - https://fkhb90.github.io
 ! - 예외 - https://campaign2.naver.com/
-campaign2.naver.com,fkhb90.github.io#@#[href*="/ads/" i]
+fkhb90.github.io#@#[href*="/ads/" i]
 !
 !
 !
