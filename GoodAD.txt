@@ -9444,8 +9444,8 @@ conan-tv.com,linkareer.com,pedia.watcha.com##[class*="banner" i]
 !
 !
 !
-! https://n.news.naver.com/ - :not([id*="channelbanner" i])
-##[id*="banner" i]:not(body):not(html):not(main):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="logo" i]):not([id*="channelbanner" i])
+! https://n.news.naver.com/ - :not([id*="channelbanner" i]) - naver 전체 전역 예외처리로 필요없음
+##[id*="banner" i]:not(body):not(html):not(main):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="logo" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 ! https://www.korea.com/ - 본문 안보임
