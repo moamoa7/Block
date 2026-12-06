@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261205
+! Version: 20261206
 !
 !
 !
@@ -1188,9 +1188,9 @@ etoland.co.kr##[id*="-comment-"]
 etoland.co.kr##[style*="grid-column"]:has([target*=blank])
 ! - - - HIT 게시판에서 광고성 글 삭제 ( (오늘의 HIT는 안지워지게)
 !etoland.co.kr##li:has([href*="/hit/hotdeal/view/"])
-etoland.co.kr##li:has(>[class*="gap"][href*="/hit/hotdeal/view/"])
+etoland.co.kr##li:has(>[class*="p-2"][href*="/hit/hotdeal/view/"])
 ! - - - 게시판에서 필요없는 게시물 없애기 (오늘의 HIT는 안지워지게 / 공지)
-etoland.co.kr##li:has([data-inouts-click="true"])
+etoland.co.kr##li[class*="gap"]:has([data-inouts-click="true"])
 ! - - - 게시판에서 지워진 게시물 없애기 - 일반 게시물 추가 (PC)
 etoland.co.kr##li:has(div [class*="flex-col"])
 ! - - - 게시판에서 지워진 게시물 없애기 - 일반 게시물 추가 (모바일)
@@ -1250,6 +1250,8 @@ inven.co.kr##.commu-right > div
 !inven.co.kr##[class*="googlesubjectad" i]
 ! - 오른쪽 혜택.이이마트
 inven.co.kr###right-imart-benefits
+! - 게시물 상단 및 하단 댓글 위 빈 공간 (광고) (모바일)
+inven.co.kr##[id*="Ad"]
 ! - 게시물 하단 작성자 프로필
 ! - - - PC
 inven.co.kr##.pcskin
@@ -4322,6 +4324,10 @@ biz.chosun.com##div[style]:has(> iframe)
 !
 ! VIONEX (https://vionexkorea.myshopify.com/)
 @@||*shopify.com$generichide
+!
+!
+! LG U+ (https://www.lguplus.com/)
+@@||lguplus.com$generichide
 
 
 
@@ -9852,10 +9858,11 @@ cineaste.co.kr#@#.h30
 ! - - - - - https://hatzze.fun/ - hint-slot" 제외
 ! - - - - - https://www.reddit.com/ - loading-slot 제외
 ! - - - https://quantpro.co.kr/ - news-list 제외
-##[class$="-slot" i]:not([class$="hint-slot" i]):not([class$="loading-slot" i]):not([class$="news-list" i])
+! - - - https://www.fnnews.com/ - ajax-slot 제외
+##[class$="-slot" i]:not([class$="hint-slot" i]):not([class$="loading-slot" i]):not([class$="news-list" i]):not([class$="ajax-slot" i])
 ! - 예외
 ! - - - https://www.mmzone.co.kr/ - 메인 상단 이미지 삭제됨
-mmzone.co.kr#@#[class$="-slot" i]:not([class$="hint-slot" i]):not([class$="loading-slot" i]):not([class$="news-list" i])
+mmzone.co.kr#@#[class$="-slot" i]:not([class$="hint-slot" i]):not([class$="loading-slot" i]):not([class$="news-list" i]):not([class$="ajax-slot" i])
 !
 !
 !
