@@ -4,7 +4,7 @@
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/List-KR/List-KR
 ! Licence: https://github.com/List-KR/List-KR/blob/master/LICENSE
-! Updated: Sun Dec  6 15:31:06 UTC 2026
+! Updated: Sun Dec  6 23:57:07 UTC 2026
 
 ||elementunit.com^$third-party
 ||mixtower.net^
