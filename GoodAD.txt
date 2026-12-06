@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261206
+! Version: 20261207
 !
 !
 !
@@ -8704,6 +8704,10 @@ platinmods.com##.notices
 !
 !
 ! Katfile  (https://katfile.com/)
+! - 팝업
+katfile.com##div[role*="dialog"]
+! - 상단 세일 배너
+katfile.com##div[id]:has([href="/?op=payments"])
 ! - 불필요한 하단 내용
 katfile.com##[id="kfMore"]
 !
