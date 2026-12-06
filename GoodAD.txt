@@ -1252,7 +1252,7 @@ inven.co.kr##.commu-right > div
 !inven.co.kr##[class*="googlesubjectad" i]
 ! - 오른쪽 혜택.이이마트
 inven.co.kr###right-imart-benefits
-! - 게시물 상단 및 하단 댓글 위 빈 공간 (광고) (모바일)
+! - 게시물 하단 댓글 위 빈 공간 (광고) (모바일)
 inven.co.kr##[id*="Ad"]
 ! - 게시물 하단 작성자 프로필
 ! - - - PC
@@ -4351,7 +4351,7 @@ biz.chosun.com##div[style]:has(> iframe)
 *$document,csp=worker-src 'none',domain=fullxh.com|hamsterix.*|megaxh.com|unlockxh4.com|xhadult2.com|xhadult3.com|xhadult4.com|xhadult5.com|xhamster.*|xhamster10.*|xhamster11.*|xhamster12.*|xhamster13.*|xhamster14.*|xhamster15.*|xhamster16.*|xhamster17.*|xhamster18.*|xhamster19.*|xhamster2.*|xhamster20.*|xhamster3.*|xhamster4.*|xhamster46.com|xhamster5.*|xhamster7.*|xhamster8.*|xhday.com|xhday1.com|xhmoon5.com|xhplanet1.com|xhplanet2.com|xhreal2.com|xhreal3.com|xhtab2.com|xhvictory.com|xhwebsite.com|xhwebsite2.com|xhwide1.com|xhwide8.com
 !
 !
-! 티비위키 (https://t.me/s/tvwiki_ott) (https://t.me/s/tvwikiurl2) (https://tvwikiurl.net/) (https://tvwiki.store/) (https://티비위키접속.com) (https://tvwiki69.net/)
+! 티비위키 (https://t.me/s/tvwiki_ott) (https://t.me/s/tvwikiurl2) (https://tvwikiurl.net/) (https://tvwiki.store/) (https://티비위키접속.com) (https://tvwiki70.net/)
 ! 티비몬 (https://t.me/s/tvmon_noti) (https://tvmon1.com/) - 텔레그램 없어짐
 ! 티비핫 (https://tvhot2.com/) - 메인주소로 접속하면 구글로 이동됨 / https://tvhot2.com/drama 와 같이 디렉토리로 이동해야함
 ! - 팝업 제거
@@ -8716,6 +8716,11 @@ katfile.com##[id="kfMore"]
 ! https://ko.h-onnano.co/
 ! - 채팅 광고
 h-onnano.co##.hon-live-card
+!
+!
+! 19피드 (https://x01.19feed.com/)
+! - 상단 배너 공간
+/19feed/##.nav-ad-strip
 
 
 
@@ -9161,9 +9166,10 @@ shopping.nate.com#@#[href*="link.coupang.com"]
 ! 조개무비 - https://tch3.fabulouslink.xyz/ - :not([src*="videodara.shop"])
 ! 트위터 - video.twimg.com
 ! myfans - myfans.jp
+! https://markets.hankyung.com/ - chart
 ! 
 ! - 네이버 뉴스 기사 오른쪽 다른 언론사 보기 팝업 사라지는거 그냥 둘 것
-##div > iframe:not([src*="about:blank"]):not([src*="/recaptcha/"]):not([src*="/player.php?"]):not([src*="/play/"]):not([src*="/embed/"]):not([src*="/embed?isAfreeca="]):not([src*="/t/"]):not([src*="/e/"]):not([src*="/v/"]):not([src*="supremejav.com"]):not([src*="7tv"]):not([src*="player.upn.one"]):not([src*="mypikpak.com"]):not([src*="goststream.com"]):not([src*="/content/"]):not([src*="/live"]):not([id*="broadcast"]):not([src*="map"]):not([id="webmediaFrame"]):not([src*="bestjavporn"]):not([class*="edit"]):not([src*="/my.html"]):not([src*="upnstreamlive.shop"]):not([data-lazy-src*="/embed/"]):not([src*="stb.strp2p.com"]):not([src*="blob:"]):not([src="/attendance/"]):not([src*="/Comment/"]):not([src*="/hgem.php?"]):not([src*="/o/"]):not([src*="/v.php?"]):not([src*="/stream/getPlayer/"]):not([src*="/play.html?"]):not([id="captcha-recaptcha"]):not([src*="cafe.naver.com"]):not([src*="/dkaptcha/"]):not([src*="/vv/"]):not([src*="/captcha/"]):not([src*="follow"]):not([src*="onet.php"]):not([src*="avatar"]):not([src*="/board/"]):not([src*="sign"]):not([src*="fmkorea.com/files/attach/"]):not([src*="/wpsview?"]):not([src*="/v3"]):not([src*="extension"]):not([src*="/hls/"]):not([src*="review"]):not([src*="/v1/Yl/player/"]):not([src*="/?v="]):not([src*="/player.html?src="]):not([src*="moviesapi.to/"]):not([src*="/v1/"]):not([src*="jav.guru"]):not([src*="n1mwq.org"]):not([src*="/embed-"]):not([src*="/videoembed/"]):not([src*="/smilegate/index-list"]):not([src*="videodara.shop"]):not([src*="video.twimg.com"]):not([src*="myfans.jp"])
+##div > iframe:not([src*="about:blank"]):not([src*="/recaptcha/"]):not([src*="/player.php?"]):not([src*="/play/"]):not([src*="/embed/"]):not([src*="/embed?isAfreeca="]):not([src*="/t/"]):not([src*="/e/"]):not([src*="/v/"]):not([src*="supremejav.com"]):not([src*="7tv"]):not([src*="player.upn.one"]):not([src*="mypikpak.com"]):not([src*="goststream.com"]):not([src*="/content/"]):not([src*="/live"]):not([id*="broadcast"]):not([src*="map"]):not([id="webmediaFrame"]):not([src*="bestjavporn"]):not([class*="edit"]):not([src*="/my.html"]):not([src*="upnstreamlive.shop"]):not([data-lazy-src*="/embed/"]):not([src*="stb.strp2p.com"]):not([src*="blob:"]):not([src="/attendance/"]):not([src*="/Comment/"]):not([src*="/hgem.php?"]):not([src*="/o/"]):not([src*="/v.php?"]):not([src*="/stream/getPlayer/"]):not([src*="/play.html?"]):not([id="captcha-recaptcha"]):not([src*="cafe.naver.com"]):not([src*="/dkaptcha/"]):not([src*="/vv/"]):not([src*="/captcha/"]):not([src*="follow"]):not([src*="onet.php"]):not([src*="avatar"]):not([src*="/board/"]):not([src*="sign"]):not([src*="fmkorea.com/files/attach/"]):not([src*="/wpsview?"]):not([src*="/v3"]):not([src*="extension"]):not([src*="/hls/"]):not([src*="review"]):not([src*="/v1/Yl/player/"]):not([src*="/?v="]):not([src*="/player.html?src="]):not([src*="moviesapi.to/"]):not([src*="/v1/"]):not([src*="jav.guru"]):not([src*="n1mwq.org"]):not([src*="/embed-"]):not([src*="/videoembed/"]):not([src*="/smilegate/index-list"]):not([src*="videodara.shop"]):not([src*="video.twimg.com"]):not([src*="myfans.jp"]):not([src*="chart"])
 !
 ! 예외
 ! https://www.itworld.co.kr/ - src="about:blank" - 스크롤 문제로 해결
@@ -9174,7 +9180,7 @@ shopping.nate.com#@#[href*="link.coupang.com"]
 ! https://max.mynamuh.com/
 ! https://poooo.ml/
 ! https://mlbpark.donga.com/ - 일부 브라우저에서 광고 허용 팝업 발생으로 예외처리
-mlbpark.donga.com,poooo.ml,max.mynamuh.com,nhsec.com,fd2ppv.cc,safe.sur.ly,mail3.nate.com#@#div > iframe:not([src*="about:blank"]):not([src*="/recaptcha/"]):not([src*="/player.php?"]):not([src*="/play/"]):not([src*="/embed/"]):not([src*="/embed?isAfreeca="]):not([src*="/t/"]):not([src*="/e/"]):not([src*="/v/"]):not([src*="supremejav.com"]):not([src*="7tv"]):not([src*="player.upn.one"]):not([src*="mypikpak.com"]):not([src*="goststream.com"]):not([src*="/content/"]):not([src*="/live"]):not([id*="broadcast"]):not([src*="map"]):not([id="webmediaFrame"]):not([src*="bestjavporn"]):not([class*="edit"]):not([src*="/my.html"]):not([src*="upnstreamlive.shop"]):not([data-lazy-src*="/embed/"]):not([src*="stb.strp2p.com"]):not([src*="blob:"]):not([src="/attendance/"]):not([src*="/Comment/"]):not([src*="/hgem.php?"]):not([src*="/o/"]):not([src*="/v.php?"]):not([src*="/stream/getPlayer/"]):not([src*="/play.html?"]):not([id="captcha-recaptcha"]):not([src*="cafe.naver.com"]):not([src*="/dkaptcha/"]):not([src*="/vv/"]):not([src*="/captcha/"]):not([src*="follow"]):not([src*="onet.php"]):not([src*="avatar"]):not([src*="/board/"]):not([src*="sign"]):not([src*="fmkorea.com/files/attach/"]):not([src*="/wpsview?"]):not([src*="/v3"]):not([src*="extension"]):not([src*="/hls/"]):not([src*="review"]):not([src*="/v1/Yl/player/"]):not([src*="/?v="]):not([src*="/player.html?src="]):not([src*="moviesapi.to/"]):not([src*="/v1/"]):not([src*="jav.guru"]):not([src*="n1mwq.org"]):not([src*="/embed-"]):not([src*="/videoembed/"]):not([src*="/smilegate/index-list"]):not([src*="videodara.shop"]):not([src*="video.twimg.com"]):not([src*="myfans.jp"])
+mlbpark.donga.com,poooo.ml,max.mynamuh.com,nhsec.com,fd2ppv.cc,safe.sur.ly,mail3.nate.com#@#div > iframe:not([src*="about:blank"]):not([src*="/recaptcha/"]):not([src*="/player.php?"]):not([src*="/play/"]):not([src*="/embed/"]):not([src*="/embed?isAfreeca="]):not([src*="/t/"]):not([src*="/e/"]):not([src*="/v/"]):not([src*="supremejav.com"]):not([src*="7tv"]):not([src*="player.upn.one"]):not([src*="mypikpak.com"]):not([src*="goststream.com"]):not([src*="/content/"]):not([src*="/live"]):not([id*="broadcast"]):not([src*="map"]):not([id="webmediaFrame"]):not([src*="bestjavporn"]):not([class*="edit"]):not([src*="/my.html"]):not([src*="upnstreamlive.shop"]):not([data-lazy-src*="/embed/"]):not([src*="stb.strp2p.com"]):not([src*="blob:"]):not([src="/attendance/"]):not([src*="/Comment/"]):not([src*="/hgem.php?"]):not([src*="/o/"]):not([src*="/v.php?"]):not([src*="/stream/getPlayer/"]):not([src*="/play.html?"]):not([id="captcha-recaptcha"]):not([src*="cafe.naver.com"]):not([src*="/dkaptcha/"]):not([src*="/vv/"]):not([src*="/captcha/"]):not([src*="follow"]):not([src*="onet.php"]):not([src*="avatar"]):not([src*="/board/"]):not([src*="sign"]):not([src*="fmkorea.com/files/attach/"]):not([src*="/wpsview?"]):not([src*="/v3"]):not([src*="extension"]):not([src*="/hls/"]):not([src*="review"]):not([src*="/v1/Yl/player/"]):not([src*="/?v="]):not([src*="/player.html?src="]):not([src*="moviesapi.to/"]):not([src*="/v1/"]):not([src*="jav.guru"]):not([src*="n1mwq.org"]):not([src*="/embed-"]):not([src*="/videoembed/"]):not([src*="/smilegate/index-list"]):not([src*="videodara.shop"]):not([src*="video.twimg.com"]):not([src*="myfans.jp"]):not([src*="chart"])
 
 !
 !
