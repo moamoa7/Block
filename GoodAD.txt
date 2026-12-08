@@ -9289,7 +9289,8 @@ bsky.app#@#[data-testid*="banner" i]:not(body):not(html):not(main)
 ##[target]:has([src*="/banner/" i]):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="/logo" i])
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 ! https://www.lezhinsnack.com/
-lezhinsnack.com#@#[target]:has([src*="/banner/" i]):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="/logo" i])
+! https://www.newsprime.co.kr/ - 이미지 삭제로 로고가 짤려서 보임
+newsprime.co.kr,lezhinsnack.com#@#[target]:has([src*="/banner/" i]):not([class*="logo" i]):not([alt*="logo" i]):not([alt*="로고"]):not([src*="/logo" i])
 !
 ! - 주소 변경이나 사라질  가능성이 높은 도메인들
 !
