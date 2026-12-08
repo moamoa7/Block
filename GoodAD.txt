@@ -4013,6 +4013,8 @@ dailypharm.com##.TOP100
 dailypharm.com##.vest_CF
 ! - 기사내 신청하기
 dailypharm.com##.pr_wrap
+! - 일부 배너 및 기사내 이벤트 배너 (모바일)
+dailypharm.com##[class*="banner2"]
 ! - 규칙 해제 (약국 Q & A 배너)
 dailypharm.com#@#.adv_box
 ! -필요없는 빈 공간
