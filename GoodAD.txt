@@ -3998,7 +3998,7 @@ dt.co.kr##[class*="-ad"]
 !
 ! 데일리팜 (https://dailypharm.com/)
 ! 필요없는거 - 오른쪽 취업정보
-dailypharm.com##.recruit
+!dailypharm.com##.recruit
 ! 필요없는거 - 오른쪽 이벤트
 dailypharm.com##.pharmstar
 ! 필요없는거 - 오른쪽 동향
@@ -4013,8 +4013,14 @@ dailypharm.com##.TOP100
 dailypharm.com##.vest_CF
 ! - 기사내 신청하기
 dailypharm.com##.pr_wrap
-! - 규칙 해제
+! - 규칙 해제 (약국 Q & A 배너)
 dailypharm.com#@#.adv_box
+! -필요없는 빈 공간
+dailypharm.com##[class*="_banner"]:has([target])
+!
+!
+! 팜리쿠르트 (https://recruit.dailypharm.com/)
+@@||recruit.dailypharm.com^$generichide
 !
 !
 ! 뉴스 투데이 (https://news2day.co.kr/)
@@ -5445,7 +5451,7 @@ sexkbj.com##.happy-inside-player
 !@@||ttse.b-cdn.net^
 !
 !
-! 탑걸 (https://kr.av탑걸.com/) (https://www.탑걸.com/) (https://kr48.topgirl.co/)
+! 탑걸 (https://kr.av탑걸.com/) (https://www.탑걸.com/) (https://kr49.topgirl.co/)
 ! 자브걸 (https://kr33.javgirl.co/)
 ! - 배너
 ! - - - 딸플릭스 (https://kr16.ddal.xyz/) -접속 불가
@@ -6511,7 +6517,7 @@ quantpro.co.kr,ivfree.asia#@#[id*="-layer" i]
 !
 ! 야동공장 (https://yagong99.com/)
 ! - 전체 배너
-! - - -AV탑걸 (https://kr48.topgirl.co/) 전체 배너
+! - - -AV탑걸 (https://kr49.topgirl.co/) 전체 배너
 !##div[class*="mx-auto" i] a[href*="http"][target*="blank"] img[src]
 ! - 예외 - https://etoland.co.kr/ - 일부 본문 내용 사라짐
 !etoland.co.kr#@#div[class*="mx-auto" i] a[href*="http"][target*="blank"] img[src]
@@ -6624,7 +6630,7 @@ fc2db.net,dmm.ppvdb.com#@#div[class*="border"]:has(> a[href][target*="_blank"] i
 !
 ! 야부리존 (https://yaburi68.com/)
 ! - 팝업  잔상 없애기 (모바일)
-! - - -  광역규칙으로 하면 AV탑걸 이미지가 안보임 (https://kr48.topgirl.co/)
+! - - -  광역규칙으로 하면 AV탑걸 이미지가 안보임 (https://kr49.topgirl.co/)
 ![$domain=/^yaburi\d+.com/]##div.centered
 /yaburi/##div.centered
 ! - 상단 배너
@@ -9625,7 +9631,7 @@ chicle.oshizi.com#@#[class^="ad-" i]:not(body):not(html):not(main):not([class^="
 ! 뽐뿌 (https://www.ppomppu.co.kr/) - 빈 공간
 ! 웃긴대학 (https://m.humoruniv.com/) - 일부 아이콘 사라짐 방지 - class="ad_bri"
 ! 뽐뿌 (https://www.ppomppu.co.kr/) - ad_slot 제외
-! https://kr48.topgirl.co/ - class="ad_banner"
+! https://kr49.topgirl.co/ - class="ad_banner"
 ##[class^="ad_" i]:not(body):not(html):not(main):not([class*="ad_" i]):not([class^="ad_bri" i]):not([class^="ad_slot" i]):not([class="ad_banner" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
@@ -9703,7 +9709,7 @@ f4scdn.com#@#[class*="_ad" i]:not(body):not(html):not(main):not([class*="_ads" i
 !
 !
 ! https://hatzze.fun/ - head-ad 제외
-! https://kr48.topgirl.co/ - load 제외
+! https://kr49.topgirl.co/ - load 제외
 ! https://etoland.co.kr/ - class="sad-count 제외
 ! ##[class*="ad-placement"]  이 규칙은 별도로 있으므로 제외
 ! https://vlxxtv.net/ - bad- 제외
