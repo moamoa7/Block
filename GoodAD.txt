@@ -282,7 +282,10 @@ thecall.co.kr#@#[id*="adsense" i]
 !||cdninstagram.com^$removeparam=ccb
 !||cdninstagram.com^$removeparam=_nc_sid
 !$removeparam=_nc_cat,domain=~instagram.com
-
+!
+!
+! 스레드 (https://www.threads.com/)
+@@||threads.com^$generichide,xhr
 !
 !
 ! 레딧 (https://www.reddit.com/)
@@ -4427,6 +4430,8 @@ news.mtn.co.kr##[class="min-h_80px"]
 ! -P2P Media Loader라는 라이브러리의 핵심(core) 스크립트입니다. jsDelivr라는 공개 CDN에서 배포되는 오픈소스 npm 패키지
 ! -영상 스트리밍을 P2P(피어 투 피어) 방식으로 분산시키는 라이브러리
 ! -P2P Media Loader를 쓰면, 같은 영상을 보고 있는 다른 시청자들끼리 영상 조각(segment)을 서로 주고받게 만듭니다. 토렌트와 비슷한 원리를 영상 스트리밍에 적용
+! - - - https://bunny-video.com/player/assets/p2p-media-loader-hlsjs.iife.min.js?v=1790520520
+! - - - https://bunny-video.com/player/assets/p2p-report.js?v=1793852010
 ! - - - https://cdn.jsdelivr.net/npm/p2p-media-loader-core@3.0.1/dist/p2p-media-loader-core.es.min.js
 ! - - - https://cdn.jsdelivr.net/npm/p2p-media-loader-hlsjs@3.0.1/dist/p2p-media-loader-hlsjs.es.min.js
 ! - - - https://poni204.com/
