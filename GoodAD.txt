@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261209
+! Version: 20261210
 !
 !
 !
@@ -82,24 +82,24 @@ lineup11.net,cgv.co.kr##html, body:style(overflow: auto !important; overflow-y: 
 !
 ! - 대한민국 정부 및 지자체 기관 (Government)
 !@@|go.kr^$generichide,image,css,font,script,xhr,frame,other
-@@||go.kr^$generichide,image,xhr,script
+@@||go.kr^$generichide,image,xhr,script,frame,css
 ! - 비영리 단체 및 공공 성격 기관 (Organization)
 !@@|or.kr^$generichide,image,css,font,script,xhr,frame,other
-@@||or.kr^$generichide,image,xhr,script
+@@||or.kr^$generichide,image,xhr,script,frame,css
 ! - 공공 연구 기관 (Research)
-@@||re.kr^$generichide,image,xhr,script
+@@||re.kr^$generichide,image,xhr,script,frame,css
 ! - 대학교 및 대학원 (Academic)
-@@||ac.kr^$generichide,image,xhr,script
+@@||ac.kr^$generichide,image,xhr,script,frame,css
 ! - 고등학교 (High School)
-@@||hs.kr^$generichide,image,xhr,script
+@@||hs.kr^$generichide,image,xhr,script,frame,css
 ! - 중학교 (Middle School)
-@@||ms.kr^$generichide,image,xhr,script
+@@||ms.kr^$generichide,image,xhr,script,frame,css
 ! - 초등학교 (Elementary School)
-@@||es.kr^$generichide,image,xhr,script
+@@||es.kr^$generichide,image,xhr,script,frame,css
 ! - 학교/특수학교 (School)
-@@||sc.kr^$generichide,image,xhr,script
+@@||sc.kr^$generichide,image,xhr,script,frame,css
 ! - 대전광역시교육청 소속 학교/기관
-@@||djsch.kr^$generichide,image,xhr,script
+@@||djsch.kr^$generichide,image,xhr,script,frame,css
 
 
 
@@ -4367,7 +4367,7 @@ news.mtn.co.kr##[class="min-h_80px"]
 *$document,csp=worker-src 'none',domain=fullxh.com|hamsterix.*|megaxh.com|unlockxh4.com|xhadult2.com|xhadult3.com|xhadult4.com|xhadult5.com|xhamster.*|xhamster10.*|xhamster11.*|xhamster12.*|xhamster13.*|xhamster14.*|xhamster15.*|xhamster16.*|xhamster17.*|xhamster18.*|xhamster19.*|xhamster2.*|xhamster20.*|xhamster3.*|xhamster4.*|xhamster46.com|xhamster5.*|xhamster7.*|xhamster8.*|xhday.com|xhday1.com|xhmoon5.com|xhplanet1.com|xhplanet2.com|xhreal2.com|xhreal3.com|xhtab2.com|xhvictory.com|xhwebsite.com|xhwebsite2.com|xhwide1.com|xhwide8.com
 !
 !
-! 티비위키 (https://t.me/s/tvwiki_ott) (https://t.me/s/tvwikiurl2) (https://tvwikiurl.net/) (https://tvwiki.store/) (https://티비위키접속.com) (https://tvwiki73.net/)
+! 티비위키 (https://t.me/s/tvwiki_ott) (https://t.me/s/tvwikiurl2) (https://tvwikiurl.net/) (https://tvwiki.store/) (https://티비위키접속.com) (https://tvwiki75.net/)
 ! 티비몬 (https://t.me/s/tvmon_noti) (https://tvmon1.com/) - 텔레그램 없어짐
 ! 티비핫 (https://tvhot2.com/) - 메인주소로 접속하면 구글로 이동됨 / https://tvhot2.com/drama 와 같이 디렉토리로 이동해야함
 ! - 팝업 제거
@@ -8161,7 +8161,7 @@ uploadrar.com###gdpr-cookie-notice
 uploadrar.com##.mb-lg-5.mb-4.text-center
 !
 !
-! AV플릭스 (https://av플릭스평생도메인.com) (https://kr5.avflix.co/)
+! AV플릭스 (https://av플릭스평생도메인.com) (https://kr6.avflix.co/)
 ! - 배너 이미지
 !||*.avflix.co/download/*$image
 ! 링크없는 배너 (아래 2규칙은 없어도 배너 이미지가 사라져서 상관없음)
@@ -8172,7 +8172,7 @@ uploadrar.com##.mb-lg-5.mb-4.text-center
 ! - 배너 공간
 /avflix/##[class*="grid"]:has([data-banner-code])
 ! 기타
-! - - - https://kr5.avflix.co/banners/partner?_rsc=1r34m
+! - - - https://kr6.avflix.co/banners/partner?_rsc=1r34m
 ! - - - 야동허브 (https://ydhub16.net/) - 배너
 /banners^$xhr
 ! - 예외
@@ -8878,7 +8878,7 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 ! https://iloa.gg/
 ! 숲 - https://res.sooplive.com/data/ad/check_new_ad.js?refresh=숫자(변동)
 ! 티빙 -  https://gw.tving.com/ad/display-ads/banner?inventoryCode=DA_BANNER&contentSeg=context%3Dmain&screenCode=CSSD0100&osCode=CSOD0900&country=KOR&lmt=1&deviceWidth=1920&deviceHeight=1080&platformType=WEB&testMode=false&orientation=l
-! AV플릭스 (https://kr5.avflix.co/) - https://kr5.avflix.co/api/v1/ad/config
+! AV플릭스 (https://kr6.avflix.co/) - https://kr6.avflix.co/api/v1/ad/config
 ! https://159i.net/ - https://sexy196.com/AD/?FID=1654753&X=1&Y=3&TYPE=3&CHANNEL=R52
 ! 이토랜드 - 스포츠룰렛 - https://etoland.co.kr/v1/squidland/play/1/ad
 ! supjav - 	https://a.eix304.com/ad?spotid=
@@ -9627,13 +9627,13 @@ fkhb90.github.io#@#[href*="/ads/" i]
 !
 !
 ! https://www.avdbs.com/ -  배우정보의 꿀파일 / 스마트파일 / 찜등록 버튼
-! https://javfc2.top/ - AD버튼 - :not([class="ad-badge"]) 제외
 ! 뽐뿌 (https://www.ppomppu.co.kr/) - 빈공간
-##[class^="ad-" i]:not(body):not(html):not(main):not([class^="ad-badge" i]):not([class^="ad-banner" i])
+! https://javfc2.top/ - AD버튼 - :not([class="ad-badge"]) 제외
+##[class^="ad-" i]:not(body):not(html):not(main):not([class^="ad-badge" i])
 !
 ! - 주소 변경이나 사라질  가능성이 낮은 도메인들
 ! https://chicle.oshizi.com/ - 본문 사라짐
-chicle.oshizi.com#@#[class^="ad-" i]:not(body):not(html):not(main):not([class^="ad-badge" i]):not([class^="ad-banner" i])
+chicle.oshizi.com#@#[class^="ad-" i]:not(body):not(html):not(main):not([class^="ad-badge" i])
 !
 !
 ! - 주소 변경이나 사라질  가능성이 높은 도메인들
