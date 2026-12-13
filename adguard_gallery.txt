@@ -1,7 +1,7 @@
 ! Title: 애드가드 갤러리 필터
 ! Description: AdGuard, uBlock Origin, wBlock, Unicorn Pro, Brave Shields의 오차단 및 남은 광고와 안티 애드블록을 해결합니다.
-! Version: 2026.12.10.1
-! TimeUpdated: 2026-12-10T10:59:28+00:00
+! Version: 2026.12.13.2
+! TimeUpdated: 2026-12-13T09:03:32+00:00
 ! Expires: 6 hours (update frequency)
 ! Homepage: https://m.dcinside.com/gallog/cent8649
 
@@ -181,8 +181,7 @@ kitpa.org##div.h-70:has(> ins.adsbygoogle)
 kloa.gg##div[class*="min-h-"]:has(> div[id]:empty):not(:has(a))
 korea.com##div[class*="banner"]
 koreatimes.com###wrapper > div.s-popup
-koreatimes.com##div.banner-box
-koreatimes.com##div.banner-wrap
+koreatimes.com##div[class*="banner-"]:has(> div[data-svcad])
 kpanews.co.kr##iframe[title="광고"][src^="https://svc.kpanews.co.kr/banner/embed"]
 kshop.co.kr##div[class^="LoginPage_simpleLogin"]:has(> span[class^="LoginPage_advertising"])
 lawtimes.co.kr###top-banner
@@ -241,6 +240,7 @@ naver.com##[class^="Home_comp_feed_ad_"]
 news2day.co.kr##.article-ad-wrapper
 newspim.com##[style*="width:100%; height:250px; margin:10px"]
 nongmin.com##div.news_txt > iframe[src*="awesomeclick.co.kr"]
+novelpia.com##.viewer-floating-banner-float
 okky.kr##div.relative.mt-16:has(> div > div > div > a[target="_blank"][href^="https://ad.doubleclick.net"]):has(> footer.border-t.bg-background)
 orbi.kr##.label-banner
 orbi.kr##.listAd
@@ -268,7 +268,6 @@ search.danawa.com##li[data-itemtype='adsmart']
 sedaily.com##.common-bottom-ad
 seoul.co.kr###bottomScrollBox
 seoul.co.kr##[class^='ad']
-shopping.naver.com##div[class^="_carouselProductList_mobile_carousel_product_list_"]:has([class^="_adMark"])
 shopping.naver.com##div[id*="ADVERTISE"][class*="contentModuleWrapper_news_ad__"]
 shopping.naver.com##li[class*="brandCRMProductList_item__"]:has(> div[class*="miniProductCard_mini_product_card__"] > [href^="https://ader.naver.com/"])
 shopping.naver.com##ul[class^="horizontalScrollListResponsive_set_list_"] > li[class^="horizontalScrollListResponsive_list_item_"]:has(> div > div[class*="productCard-module_product_card_"] a[class*="adButton-module_"])
@@ -315,7 +314,6 @@ youthassembly.kr##.coupang-box
 yozm.wishket.com##[data-testid="top-banner"]
 yozm.wishket.com##[data-testid^="advertisement-"]
 !
-/vue/component/common/banner_modal.vue
 ||*nestads.*
 ||ader.naver.com/*c=m_$all
 ||ader.naver.com/v1/$all
@@ -579,3 +577,4 @@ m.dcinside.com#%#//scriptlet('trusted-create-element', 'section.grid > .gallview
 m.dcinside.com#%#//scriptlet('trusted-create-element', 'section.grid > .gallview-tit-box:not(:has(span.sp-icon)) > div > ul.ginfo2', 'li', '', 'PC')
 m.dcinside.com#%#//scriptlet('trusted-set-local-storage-item', 'imgSizeSetting', 'ori')
 m.youtube.com#%#setInterval(function(){for(var e=document.querySelectorAll(".slim-subscribe-button"),t=0;t<e.length;t++){var n=e[t];if(null!==n.offsetParent&&!n.parentElement.querySelector(".pip-btn")){var i=document.createElement("div");i.className="pip-btn",i.innerText="PiP",i.tabIndex=0,i.style.cssText="display:flex;align-items:center;justify-content:center;background-color:#f2f2f2;border-radius:16px;height:32px;padding:0 12px;margin-left:8px;font-family:Roboto,Arial,sans-serif;font-size:12px;font-weight:500;color:#0f0f0f;cursor:pointer;outline:none;user-select:none;transition:background-color 0.2s",i.onmouseover=function(){this.style.backgroundColor="#e5e5e5"},i.onmouseout=function(){this.style.backgroundColor="#f2f2f2"},i.onclick=function(e){e.preventDefault(),e.stopPropagation();var t=document.querySelector("video");t&&(t.removeAttribute("disablepictureinpicture"),document.pictureInPictureElement?document.exitPictureInPicture():t.requestPictureInPicture())},i.onfocus=i.onmouseenter=function(){if(!window._pipT){window._pipT=1;var e=document.createElement("div");e.innerText="By Gallery Filter",e.style.cssText="position:fixed;z-index:9999;padding:4px 8px;background:rgba(255,255,255,0.8);border:1px solid rgba(0,0,0,0.2);border-radius:4px;box-shadow:0 2px 5px rgba(0,0,0,0.1);backdrop-filter:blur(3px);font-size:11px;font-family:sans-serif;color:black;pointer-events:none;opacity:1;transition:opacity 0.5s ease-out;";var t=this.getBoundingClientRect();e.style.top=t.top-30+"px",e.style.left=t.left+t.width/2+"px",e.style.transform="translateX(-50%)",document.body.appendChild(e),setTimeout(function(){e.style.opacity="0",setTimeout(function(){e.remove()},500)},1500)}},n.style.display="flex",n.style.alignItems="center",n.appendChild(i)}}},1e3);
+novelpia.com#%#(()=>{const N=String.fromCharCode(10),r=()=>{const d=document.querySelector('div[onclick^="navi_view"]');if(!d)return!1;const c=document.querySelector('div.cover-wrapper'),f=c||d.querySelector('font.line');if(!f||f.dataset.cpBtn)return!1;f.dataset.cpBtn='1';const w=c||document.createElement('font');c||(w.className='line',w.style.display='block',f.before(w),w.after(document.createElement('br')));const t=document.querySelector('div.menu-title-wrapper'),n=((t&&t.textContent||'').replace(/\s+/g,' ').trim())||'text',fn=n.replace(/[\\/:*?"<>|]/g,''),J=s=>/^[A-Za-z0-9+/=_-]{40,}$/.test(s.trim()),V=e=>{if(/^(BUTTON|IMG|SCRIPT|STYLE|P)$/.test(e.tagName)||e.classList.contains('cover-wrapper'))return!1;const s=getComputedStyle(e);return'none'!==s.display&&'hidden'!==s.visibility&&'0'!==s.opacity&&parseFloat(s.fontSize)>0&&!(e.offsetWidth<1&&e.offsetHeight<1&&e.textContent.trim())},T=e=>[...e.childNodes].map(c=>3===c.nodeType?J(c.nodeValue)?'':c.nodeValue:1===c.nodeType&&V(c)?T(c):'').join(''),g=()=>'<'+n+'>'+N+N+N+N+[...d.querySelectorAll('font.line')].map(e=>T(e).trim()).join(N).replace(new RegExp('^'+N+'+|'+N+'+$','g'),''),b=(x,h)=>{const e=document.createElement('button');e.textContent=x;e.onclick=v=>{v.stopPropagation();h()};w.appendChild(e)};b('복사',()=>{const s=g();navigator.clipboard?navigator.clipboard.writeText(s):(()=>{const a=document.createElement('textarea');a.value=s;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()})()});b('다운로드',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([g()],{type:'text/plain;charset=utf-8'}));a.download=fn+'.txt';a.click();URL.revokeObjectURL(a.href)});return!0},p=()=>{let i=0,t=setInterval(()=>{if(r()||++i>100)clearInterval(t)},100);};'loading'===document.readyState?document.addEventListener('DOMContentLoaded',p):p()})()
