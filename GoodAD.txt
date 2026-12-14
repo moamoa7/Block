@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261214
+! Version: 20261215
 !
 !
 !
@@ -8357,7 +8357,8 @@ javfilms.com##div[class*="xs"]:has([target*="blank"])
 !
 ! nJAV.com (https://www.njav.com/)
 ! - 영상 오른쪽 빈 공간
-##[id^="ad"]:has(script):not([id^="ad-"]):not([id^="ad_"])
+! - ! https://jjisso.tistory.com/ - 본문 일부 사라짐 - adapt-ad
+##[id^="ad"]:has(script):not([id^="ad-"]):not([id^="ad_"]):not([id*="adapt-ad"])
 ! - 영상 재생 가능하게
 ! - - - https://njav.fun/
 @@||upload18.org^$ehide
@@ -8812,6 +8813,8 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 !
 ! https://kkutugame.kr/ - https://kkutugame.kr/js/site-ads.js?v=20260928-family-1  // https://kkutugame.kr/css/site-ads.css?v=20260926-5
 *-ads.*
+! - 예외 - https://platinmods.com/ - 댓글 안써짐
+@@*-ads.*$domain=platinmods.com
 !
 !
 *ad-*:not(-ad-)
@@ -8835,7 +8838,7 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 ! https://platinmods.com/
 ! 틱톡 - https://sf16-website-login.neutral.ttwstatic.com/obj/tiktok_web_login_static/tiktok/webapp/main/player-split/webapp-desktop/static/js/async/ttam-ads-cta.e2368d52.js
 *-ads-*
-@@-ads-$domain=github.com
+@@-ads-$domain=github.com|platinmods.com
 !
 !
 *_ad*:not(_ad_)
@@ -8981,6 +8984,8 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 ! - 예외 - https://gofile.io/ - 로딩 불가
 !@@||*/ads*$domain=github.com|search.brave.com|gofile.io
 !@@||*/ads*$domain=login.coupang.com
+! - 메인 배너 - 일부 배너가 광고
+tcafe21.com##[class="tcbn-wrap"]
 !
 !
 ! 티비위키 / 티비몬 / 티비핫 - https://player.bunny-frame.online/js/ad_fetcher.js?v=1789073195
@@ -9786,7 +9791,8 @@ luminscdn.xyz,up-4ever.net,platinmods.com#@#[class*="ads" i]:not(body):not(html)
 !
 ! https://damoang.net/
 ! https://yagong99.com/ - 개별 목록 영상내 하단 배너
-##[id$="-ad" i]:not(body):not(html):not(main)
+! https://jjisso.tistory.com/ - 본문 일부 사라짐 - adapt-ad
+##[id$="-ad" i]:not(body):not(html):not(main):not([id*="adapt-ad"])
 !
 !
 !
