@@ -1,0 +1,61 @@
+name: Sync AdGuard Gallery filter
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'   # 6시간마다
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch upstream & merge custom rules
+        run: |
+          set -euo pipefail
+          SRC="https://raw.githubusercontent.com/hooray804/adguard-gallery-filter/main/filter.txt"
+
+          # 원본 필터를 받아 임시 파일로 저장 (CRLF 제거)
+          curl -fsSL "$SRC" | sed 's/\r$//' > upstream.txt
+          echo "upstream lines: $(wc -l < upstream.txt)"
+          grep -m1 '^! Version:' upstream.txt || true
+
+          # 받은 파일이 비었거나 잘린 것 같으면 기존 파일을 건드리지 않고 실패로 끝낸다
+          if ! grep -q '^! Title:' upstream.txt || [ "$(wc -l < upstream.txt)" -lt 100 ]; then
+            echo "::error::upstream filter looks broken - adguard_gallery.txt left unchanged"
+            exit 1
+          fi
+
+          # 원본은 손대지 않고 그대로 쓰고, 커스텀 규칙만 중복 없이 뒤에 덧붙인다
+          cp upstream.txt adguard_gallery.txt
+
+          while IFS= read -r rule || [ -n "$rule" ]; do
+            rule="${rule%$'\r'}"
+            case "$rule" in
+              ''|'!'*) continue ;;   # 빈 줄 / 주석
+            esac
+            if grep -qxF "$rule" upstream.txt; then
+              echo "skip (upstream already has it): ${rule:0:50}..."
+            else
+              printf '%s\n' "$rule" >> adguard_gallery.txt
+              echo "added custom rule: ${rule:0:50}..."
+            fi
+          done < adguard_gallery_custom.txt
+
+          echo "result lines: $(wc -l < adguard_gallery.txt)"
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add adguard_gallery.txt
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Sync adguard_gallery.txt from upstream"
+            git push
+          fi
