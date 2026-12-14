@@ -1,0 +1,14 @@
+! ─────────────────────────────────────────────────────────────
+! adguard_gallery.txt 커스텀 규칙
+!
+! .github/workflows/sync-adguard-gallery.yml 이 6시간마다
+! hooray804/adguard-gallery-filter 의 filter.txt 를 받아
+! adguard_gallery.txt 로 만들 때, 아래 규칙들을 뒤에 덧붙입니다.
+!
+! · 여기에 규칙을 추가/삭제하면 다음 동기화 때 반영됩니다.
+! · '!' 로 시작하는 줄은 이 파일에만 남는 주석입니다. (필터에는 안 들어감)
+! · 원본(filter.txt)에 이미 있는 규칙은 중복해서 넣지 않습니다.
+! ─────────────────────────────────────────────────────────────
+
+! novelpia.com: 본문 '복사 / 다운로드' 버튼 추가
+novelpia.com#%#(()=>{const N=String.fromCharCode(10),r=()=>{const d=document.querySelector('div[onclick^="navi_view"]');if(!d)return!1;const c=document.querySelector('div.cover-wrapper'),f=c||d.querySelector('font.line');if(!f||f.dataset.cpBtn)return!1;f.dataset.cpBtn='1';const w=c||document.createElement('font');c||(w.className='line',w.style.display='block',f.before(w),w.after(document.createElement('br')));const t=document.querySelector('div.menu-title-wrapper'),n=((t&&t.textContent||'').replace(/\s+/g,' ').trim())||'text',fn=n.replace(/[\\/:*?"<>|]/g,''),J=s=>/^[A-Za-z0-9+/=_-]{40,}$/.test(s.trim()),V=e=>{if(/^(BUTTON|IMG|SCRIPT|STYLE|P)$/.test(e.tagName)||e.classList.contains('cover-wrapper'))return!1;const s=getComputedStyle(e);return'none'!==s.display&&'hidden'!==s.visibility&&'0'!==s.opacity&&parseFloat(s.fontSize)>0&&!(e.offsetWidth<1&&e.offsetHeight<1&&e.textContent.trim())},T=e=>[...e.childNodes].map(c=>3===c.nodeType?J(c.nodeValue)?'':c.nodeValue:1===c.nodeType&&V(c)?T(c):'').join(''),g=()=>'<'+n+'>'+N+N+N+N+[...d.querySelectorAll('font.line')].map(e=>T(e).trim()).join(N).replace(new RegExp('^'+N+'+|'+N+'+$','g'),''),b=(x,h)=>{const e=document.createElement('button');e.textContent=x;e.onclick=v=>{v.stopPropagation();h()};w.appendChild(e)};b('복사',()=>{const s=g();navigator.clipboard?navigator.clipboard.writeText(s):(()=>{const a=document.createElement('textarea');a.value=s;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()})()});b('다운로드',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([g()],{type:'text/plain;charset=utf-8'}));a.download=fn+'.txt';a.click();URL.revokeObjectURL(a.href)});return!0},p=()=>{let i=0,t=setInterval(()=>{if(r()||++i>100)clearInterval(t)},100);};'loading'===document.readyState?document.addEventListener('DOMContentLoaded',p):p()})()
