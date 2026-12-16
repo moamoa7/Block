@@ -1,10 +1,10 @@
 ! Title: List-KR filters list Classic for uBlock Origin
 ! Description: uBlock Origin용 List-KR 클래식 필터 리스트입니다. 한국어권 웹 페이지 및 앱에 있는 광고와 거부되지 않은 안티 애드블록을 차단합니다.
-! Version: 2026.20801.1
+! Version: 2026.20802.2
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/List-KR/List-KR
 ! Licence: https://github.com/List-KR/List-KR/blob/master/LICENSE
-! Updated: Tue Dec 15 00:40:03 UTC 2026
+! Updated: Wed Dec 16 01:56:23 UTC 2026
 
 ||tblcontent.com^
 ||elementunit.com^$third-party
@@ -1634,6 +1634,14 @@ ipokergosu.com/banner/$domain=pokergosu.com
 ! DOMAIN-REFRESHER: START
 !
 ! aglint-disable-next-line no-invalid-modifiers
+||tvtok*.com/api/banners$domain=/tvtok[0-9]+\.com/
+! aglint-disable-next-line no-invalid-modifiers
+||tvtok*.com/popup-$domain=/tvtok[0-9]+\.com/
+! aglint-disable-next-line no-invalid-modifiers
+/embed/play-ads$domain=/tvtok[0-9]+\.com/
+! aglint-disable-next-line no-invalid-modifiers
+||apisvc*.com/data/banner/$domain=/tvhot[0-9]+\.com/
+! aglint-disable-next-line no-invalid-modifiers
 ||newxtoon*.com/build/assets/home-ad-popups$domain=/newxtoon[0-9]+\.com/
 ! aglint-disable-next-line no-invalid-modifiers
 ||quicksharefiles.*/ads/$domain=/newxtoon[0-9]+\.com/
@@ -2054,6 +2062,7 @@ dpg.danawa.com###danawa-gnb-banner
 m.danawa.com##.goods-list__ad
 danawa.com###danawa_main_container > .main-top > .main-top__center > .main-middlebnr
 !
+daangn.com##li:has(a[rel~="sponsored"])
 www.webtoonguide.com###ti-banner-div
 www.aladin.co.kr###w_t_event
 ilbe.com##.ilbe-cutin
@@ -3434,6 +3443,8 @@ kio.ac##main > div:has(> div > div > a > img)
 !
 ! DOMAIN-REFRESHER: START
 !
+[$domain=/tvtok[0-9]+\.com/]##.addr-pop
+[$domain=/^tvhot[0-9]+\.com/]##a[href^="/b.php"]
 kotbc2.com##.banner-area-main
 toonkor.net##.col-md-12.mobile-banner
 v2.ohli365.org##section[aria-label="상단 배너 광고"]
@@ -4015,8 +4026,6 @@ thelabyrinth.co.kr##+js(no-fetch-if, pagead2.googlesyndication.com method:HEAD)
 windowsforum.kr##+js(aeld, load, 'banner.offsetHeight')
 etoland.co.kr##+js(no-fetch-if, /pagead2.googlesyndication.com|googleads.g.doubleclick.net|googletagservices.com|securepubads.g.doubleclick.net|googleads.g.doubleclick.net|google-analytics.com|googlesyndication.com|doubleclick.net/)
 ||ragmaya.kr/static/rm_adblock_wall.js
-! aglint-disable-next-line no-invalid-modifiers
-@@_vercel/insights/script.js$domain=bser-koroshi.vercel.app,xmlhttprequest
 algumon.com##div[id^="deal-"].card ~ .bg-base-100:has(> div[style] > div[class^="fallback svelte-"])
 cheatdot.com##+js(nostif, 'window.getComputedStyle(t).display')
 tv.jtbc.co.kr,mvod.jtbc.co.kr,onair.jtbc.co.kr##+js(nostif, 'getComputedStyle(t).getPropertyValue("visibility")')
