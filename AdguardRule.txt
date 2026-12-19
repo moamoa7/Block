@@ -61,7 +61,7 @@
 @@||kakao*.$stealth=dpi
 @@||kb*.$stealth=dpi
 @@||kfc*.$stealth=dpi
-@@||kiwoom.com^$stealth=dpi
+@@||kiwoom*.com^$stealth=dpi
 @@||korcham.net^$stealth=dpi
 @@||korea*.com^$stealth=dpi
 @@||kr^$stealth=dpi
@@ -70,15 +70,15 @@
 @@||live.com^$stealth=dpi
 @@||lott*.$stealth=dpi
 @@||miraeasset*.com^$stealth=dpi
-@@||mobis.com^$stealth=dpi
+@@||mobis*.com^$stealth=dpi
 @@||monimo.com^$stealth=dpi
 @@||ms*.$stealth=dpi
 @@||ms^$stealth=dpi
 @@||my*.$stealth=dpi
 @@||naver.com^$stealth=push
-@@||nc.com^$stealth=dpi
+@@||nc*.com^$stealth=dpi
 @@||nexon.com^$stealth=dpi
-@@||nonghyup.com^$stealth=dpi
+@@||nonghyup*.com^$stealth=dpi
 @@||onstove.com^$stealth=dpi
 @@||plaync.com^$stealth=dpi
 @@||postype.com^$stealth=push
