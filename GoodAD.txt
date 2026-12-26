@@ -4,7 +4,7 @@
 ! Title: GoodAD
 ! Description: Personal AdBlock List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261215
+! Version: 20261226
 !
 !
 !
@@ -383,7 +383,8 @@ mypikpak.com##.operation-container
 !/gtag.js
 ! - 기타
 ! - - - https://mypikpak.com/pikcloud/BWpG6vT5.js
-/bwp*js
+! - - - https://search.brave.com/ 오른쪽 사라짐으로 규칙 취소
+!/bwp*js
 ! - https://rcv5-sp.mypikpak.com/api/stat/~
 ^stat^
 !
@@ -1223,6 +1224,10 @@ etoland.co.kr#%#//scriptlet('prevent-window-open')
 ||toss.shopping^$popup,domain=etoland.co.kr
 !||etoland.co.kr/b/hotdeal/list^$popup,domain=etoland.co.kr
 ||etoland.co.kr^$popup,domain=etoland.co.kr
+||aliexpress.com^$popup,domain=etoland.co.kr
+||lpweb.kr^$popup,domain=etoland.co.kr
+||gmarket.co.kr^$popup,domain=etoland.co.kr
+||agoda.com^$popup,domain=etoland.co.kr
 !
 !
 !
@@ -1279,6 +1284,11 @@ inven.co.kr#@#.ad
 ! -왼쪽 배너
 !##.ad-left
 !##[class*="ad-left" i]
+! - 메인 타이틀 이미지 삭제 방지 - LIST-KR 규칙 무력화
+! - - - - /^https?:\/\/[a-z0-9-\.]*[a-z0-9-]+\.[a-z]+\/bannerpop\/uploads\//
+@@||cdn.it.chosun.com/bannerpop/uploads/
+! - 기사 오른쪽 배너? 빈공간
+chosun.com##[style*="margin:0; background"]
 ! - 예외
 ! - - -  조선일보 (https://www.chosun.com/)
 !chosun.com#@#[class*="ad-left" i]
@@ -2871,11 +2881,13 @@ shana.pe.kr##+js(set, checkShanaBlock, noopFunc)
 !
 ! 블라인드 (https://www.teamblind.com/)
 ! 스크립 차단 안내 팝업 (##[style*="z-index: 이 뒤의 값은 랜덤으로 변하므로 넣으면 안됨"])
-www.teamblind.com##[style*="z-index:"]
+teamblind.com##[style*="z-index:"]
 ! 개별 오른쪽 배너
 ##aside>:has([class="kakao_ad_area"])
 ! - ##[class^="ad" i] 차단 해제 - 상단 제목 날라감
 !teamblind.com/#@#[class^="ad" i]
+! - 내용 상단 빈 공간
+teamblind.com##[class="brandad"]
 !
 !
 ! https://www.daejeonsarangcard.kr/
@@ -4371,7 +4383,7 @@ news.mtn.co.kr##[class="min-h_80px"]
 *$document,csp=worker-src 'none',domain=fullxh.com|hamsterix.*|megaxh.com|unlockxh4.com|xhadult2.com|xhadult3.com|xhadult4.com|xhadult5.com|xhamster.*|xhamster10.*|xhamster11.*|xhamster12.*|xhamster13.*|xhamster14.*|xhamster15.*|xhamster16.*|xhamster17.*|xhamster18.*|xhamster19.*|xhamster2.*|xhamster20.*|xhamster3.*|xhamster4.*|xhamster46.com|xhamster5.*|xhamster7.*|xhamster8.*|xhday.com|xhday1.com|xhmoon5.com|xhplanet1.com|xhplanet2.com|xhreal2.com|xhreal3.com|xhtab2.com|xhvictory.com|xhwebsite.com|xhwebsite2.com|xhwide1.com|xhwide8.com
 !
 !
-! 티비위키 (https://t.me/s/tvwiki_ott) (https://t.me/s/tvwikiurl2) (https://tvwikiurl.net/) (https://tvwiki.store/) (https://tvwikiurl.net/) (https://티비위키접속.com/) (https://tvwiki78.net/)
+! 티비위키 (https://t.me/s/tvwiki_ott) (https://t.me/s/tvwikiurl2) (https://tvwikiurl.net/) (https://tvwiki.store/) (https://tvwikiurl.net/) (https://티비위키접속.com/) (https://tvwiki27.site/)
 ! 티비몬 (https://t.me/s/tvmon_noti) (https://tvmon1.com/) - 텔레그램 없어짐
 ! 티비핫 (https://tvhot2.com/) - 메인주소로 접속하면 구글로 이동됨 / https://tvhot2.com/drama 와 같이 디렉토리로 이동해야함
 ! - 팝업 제거
@@ -4458,7 +4470,8 @@ news.mtn.co.kr##[class="min-h_80px"]
 ! - - - Linkkf 애니 TV (https://linkani.tv/)
 ! - - - https://ko.javfc2.live/
 ! - - - https://ko.hplives.com/
-##[class*="-layers"]
+! - 예외 - https://jongalab.com/ - lucide-layer
+##[class*="-layers"]:not([class*="lucide-layers"])
 ! - 기타 (추적·측정)
 ! - - - ||t.peertrk.com/api/live/report^
 ! - - - ||peertrk.com/api/live/report$domain=bunny-frame.online
@@ -4899,7 +4912,7 @@ joatoon-oa.com##.bg-opacity-50
 ##div:has(> .theme-popup-stack)
 !
 !
-! 뉴토끼 (https://뉴토끼우회.com)  (https://뉴토주소.com) (https://toki39.com/) (https://sbxh9.com/)
+! 뉴토끼 (https://t.me/s/newtoki123) (https://t.me/+4jn-p3QmrFEzMWZl) (https://뉴토끼우회.com)  (https://뉴토주소.com) (https://toki45.com/) (https://sbxh9.com/)
 ! ===== sbxh 광고 트래픽 허용 =====
 !@@||sbxh*.com^$generichide,xhr,script
 !@@||toki*.com^$generichide,xhr,script
@@ -4918,7 +4931,7 @@ joatoon-oa.com##.bg-opacity-50
 ! - - - 굳이 추가하지 않아도 기능엔 문제가 없음
 ! - - - 외부 anti-adblock 추적 서버 차단 (DNS에 등록 필요)
 ! ////////////////////
-! - https://toki37.com/ List-KR 미등록으로 개별 추가
+! - https://toki45.com/ List-KR 미등록으로 개별 추가
 !/toki/##[data-brs][data-br]
 ! - 차단 도메인
 ||whoas.xyz^
@@ -4964,7 +4977,7 @@ joatoon-oa.com##.bg-opacity-50
 ! - - - adguard
 !@@/ad/*$domain=/^toki\d+\.[a-z.]+$/|/^sbxh\d+\.[a-z.]+$/|/^newtoki\d+\.[a-z.]+$/
 !
-! - https://toki37.com/wasm/ad-guard/ad_guard.js 차단으로 소설 안나옴
+! - https://toki45.com/wasm/ad-guard/ad_guard.js 차단으로 소설 안나옴
 ! - - - ublock
 !@@/ad-*$domain=/^toki\d+\.[a-z.]+$/|/^sbxh\d+\.[a-z.]+$/|/^newtoki\d+\.[a-z.]+$/
 ! - - - adguard
@@ -5533,7 +5546,8 @@ topgirl.co,javgirl.co,ddal.xyz##[class*="custom-button" i]
 ! - - - - https://www.cybermania.ws/ - 페이팔 버튼
 ##[class="textwidget" i][class^="textwidget" i] [target*="blank"] img
 ! - 예외 - https://jpporn.net/ - 멤버쉽 가입 버튼
-jpporn.net#@#[class="textwidget" i][class^="textwidget" i] [target*="blank"] img
+! - 예외 - https://newsfield.net/ - 유튜브 이미지 삭제
+newsfield.net,jpporn.net#@#[class="textwidget" i][class^="textwidget" i] [target*="blank"] img
 ! - 젤 하단 배너
 ! - - - PC
 !##[class="happy-footer"]
@@ -8832,7 +8846,7 @@ trand.co.kr - https://ads-partners.coupang.com/g.js
 !
 ! - 예외
 @@-ad-$css
-@@-ad-$domain=nate.com|www.twitch.tv|youtube.com|tiktok.com|github.com
+@@-ad-$domain=nate.com|www.twitch.tv|youtube.com|tiktok.com|github.com|platinmods.com
 !
 !
 ! https://platinmods.com/
@@ -9013,7 +9027,7 @@ tcafe21.com##[class="tcbn-wrap"]
 ! https://loawa.com/
 ! https://www.tiktok.com/
 ! https://fc2db.net/ - https://fc2db.net/wp-content/themes/media-catalog-theme/js/ad-tracker.js?ver=2.0.0
-! 뉴토끼 - https://toki37.com/wasm/ad-guard/ad_guard.js?v=b1787955762841-wasm-1787955762844
+! 뉴토끼 - https://toki45.com/wasm/ad-guard/ad_guard.js?v=b1787955762841-wasm-1787955762844
 ! javclick.com / manko.fun - https://a.pemsrv.com/ad-provider.js
 ! www.twidouga.net - https://a.pemsrv.com/ad-provider.js
 ! https://dmm.ppvdb.com/ - https://dmm.ppvdb.com/wp-content/themes/media-catalog-theme/js/ad-tracker.js?ver=1.0.0
@@ -9200,9 +9214,11 @@ shopping.nate.com#@#[href*="link.coupang.com"]
 ! myfans - myfans.jp
 ! https://markets.hankyung.com/ - chart
 ! 야모아 (https://www.19wiki1.com/) - 주소 수시로 바뀔 수 있음 - 19wiki1-com
+! https://letflow27.itch.io/ - index.html?
+! https://newsfield.net/ - newsfield.net
 ! 
 ! - 네이버 뉴스 기사 오른쪽 다른 언론사 보기 팝업 사라지는거 그냥 둘 것
-##div > iframe:not([src*="about:blank"]):not([src*="/recaptcha/"]):not([src*="/player.php?"]):not([src*="/play/"]):not([src*="/embed/"]):not([src*="/embed?isAfreeca="]):not([src*="/t/"]):not([src*="/e/"]):not([src*="/v/"]):not([src*="supremejav.com"]):not([src*="7tv"]):not([src*="player.upn.one"]):not([src*="mypikpak.com"]):not([src*="goststream.com"]):not([src*="/content/"]):not([src*="/live"]):not([id*="broadcast"]):not([src*="map"]):not([id="webmediaFrame"]):not([src*="bestjavporn"]):not([class*="edit"]):not([src*="/my.html"]):not([src*="upnstreamlive.shop"]):not([data-lazy-src*="/embed/"]):not([src*="stb.strp2p.com"]):not([src*="blob:"]):not([src="/attendance/"]):not([src*="/Comment/"]):not([src*="/hgem.php?"]):not([src*="/o/"]):not([src*="/v.php?"]):not([src*="/stream/getPlayer/"]):not([src*="/play.html?"]):not([id="captcha-recaptcha"]):not([src*="cafe.naver.com"]):not([src*="/dkaptcha/"]):not([src*="/vv/"]):not([src*="/captcha/"]):not([src*="follow"]):not([src*="onet.php"]):not([src*="avatar"]):not([src*="/board/"]):not([src*="sign"]):not([src*="fmkorea.com/files/attach/"]):not([src*="/wpsview?"]):not([src*="/v3"]):not([src*="extension"]):not([src*="/hls/"]):not([src*="review"]):not([src*="/v1/Yl/player/"]):not([src*="/?v="]):not([src*="/player.html?src="]):not([src*="moviesapi.to/"]):not([src*="/v1/"]):not([src*="jav.guru"]):not([src*="n1mwq.org"]):not([src*="/embed-"]):not([src*="/videoembed/"]):not([src*="/smilegate/index-list"]):not([src*="videodara.shop"]):not([src*="video.twimg.com"]):not([src*="myfans.jp"]):not([src*="chart"]):not([src*="19wiki1-com"])
+##div > iframe:not([src*="about:blank"]):not([src*="/recaptcha/"]):not([src*="/player.php?"]):not([src*="/play/"]):not([src*="/embed/"]):not([src*="/embed?isAfreeca="]):not([src*="/t/"]):not([src*="/e/"]):not([src*="/v/"]):not([src*="supremejav.com"]):not([src*="7tv"]):not([src*="player.upn.one"]):not([src*="mypikpak.com"]):not([src*="goststream.com"]):not([src*="/content/"]):not([src*="/live"]):not([id*="broadcast"]):not([src*="map"]):not([id="webmediaFrame"]):not([src*="bestjavporn"]):not([class*="edit"]):not([src*="/my.html"]):not([src*="upnstreamlive.shop"]):not([data-lazy-src*="/embed/"]):not([src*="stb.strp2p.com"]):not([src*="blob:"]):not([src="/attendance/"]):not([src*="/Comment/"]):not([src*="/hgem.php?"]):not([src*="/o/"]):not([src*="/v.php?"]):not([src*="/stream/getPlayer/"]):not([src*="/play.html?"]):not([id="captcha-recaptcha"]):not([src*="cafe.naver.com"]):not([src*="/dkaptcha/"]):not([src*="/vv/"]):not([src*="/captcha/"]):not([src*="follow"]):not([src*="onet.php"]):not([src*="avatar"]):not([src*="/board/"]):not([src*="sign"]):not([src*="fmkorea.com/files/attach/"]):not([src*="/wpsview?"]):not([src*="/v3"]):not([src*="extension"]):not([src*="/hls/"]):not([src*="review"]):not([src*="/v1/Yl/player/"]):not([src*="/?v="]):not([src*="/player.html?src="]):not([src*="moviesapi.to/"]):not([src*="/v1/"]):not([src*="jav.guru"]):not([src*="n1mwq.org"]):not([src*="/embed-"]):not([src*="/videoembed/"]):not([src*="/smilegate/index-list"]):not([src*="videodara.shop"]):not([src*="video.twimg.com"]):not([src*="myfans.jp"]):not([src*="chart"]):not([src*="19wiki1-com"]):not([src*="index.html?"]):not([src*="newsfield.net"])
 !
 ! 예외
 ! https://www.itworld.co.kr/ - src="about:blank" - 스크롤 문제로 해결
@@ -9213,7 +9229,8 @@ shopping.nate.com#@#[href*="link.coupang.com"]
 ! https://max.mynamuh.com/
 ! https://poooo.ml/
 ! https://mlbpark.donga.com/ - 일부 브라우저에서 광고 허용 팝업 발생으로 예외처리
-mlbpark.donga.com,poooo.ml,max.mynamuh.com,nhsec.com,fd2ppv.cc,safe.sur.ly,mail3.nate.com#@#div > iframe:not([src*="about:blank"]):not([src*="/recaptcha/"]):not([src*="/player.php?"]):not([src*="/play/"]):not([src*="/embed/"]):not([src*="/embed?isAfreeca="]):not([src*="/t/"]):not([src*="/e/"]):not([src*="/v/"]):not([src*="supremejav.com"]):not([src*="7tv"]):not([src*="player.upn.one"]):not([src*="mypikpak.com"]):not([src*="goststream.com"]):not([src*="/content/"]):not([src*="/live"]):not([id*="broadcast"]):not([src*="map"]):not([id="webmediaFrame"]):not([src*="bestjavporn"]):not([class*="edit"]):not([src*="/my.html"]):not([src*="upnstreamlive.shop"]):not([data-lazy-src*="/embed/"]):not([src*="stb.strp2p.com"]):not([src*="blob:"]):not([src="/attendance/"]):not([src*="/Comment/"]):not([src*="/hgem.php?"]):not([src*="/o/"]):not([src*="/v.php?"]):not([src*="/stream/getPlayer/"]):not([src*="/play.html?"]):not([id="captcha-recaptcha"]):not([src*="cafe.naver.com"]):not([src*="/dkaptcha/"]):not([src*="/vv/"]):not([src*="/captcha/"]):not([src*="follow"]):not([src*="onet.php"]):not([src*="avatar"]):not([src*="/board/"]):not([src*="sign"]):not([src*="fmkorea.com/files/attach/"]):not([src*="/wpsview?"]):not([src*="/v3"]):not([src*="extension"]):not([src*="/hls/"]):not([src*="review"]):not([src*="/v1/Yl/player/"]):not([src*="/?v="]):not([src*="/player.html?src="]):not([src*="moviesapi.to/"]):not([src*="/v1/"]):not([src*="jav.guru"]):not([src*="n1mwq.org"]):not([src*="/embed-"]):not([src*="/videoembed/"]):not([src*="/smilegate/index-list"]):not([src*="videodara.shop"]):not([src*="video.twimg.com"]):not([src*="myfans.jp"]):not([src*="chart"]):not([src*="19wiki1-com"])
+! https://poki.com/ - 게임이 안나옴
+poki.com,mlbpark.donga.com,poooo.ml,max.mynamuh.com,nhsec.com,fd2ppv.cc,safe.sur.ly,mail3.nate.com#@#div > iframe:not([src*="about:blank"]):not([src*="/recaptcha/"]):not([src*="/player.php?"]):not([src*="/play/"]):not([src*="/embed/"]):not([src*="/embed?isAfreeca="]):not([src*="/t/"]):not([src*="/e/"]):not([src*="/v/"]):not([src*="supremejav.com"]):not([src*="7tv"]):not([src*="player.upn.one"]):not([src*="mypikpak.com"]):not([src*="goststream.com"]):not([src*="/content/"]):not([src*="/live"]):not([id*="broadcast"]):not([src*="map"]):not([id="webmediaFrame"]):not([src*="bestjavporn"]):not([class*="edit"]):not([src*="/my.html"]):not([src*="upnstreamlive.shop"]):not([data-lazy-src*="/embed/"]):not([src*="stb.strp2p.com"]):not([src*="blob:"]):not([src="/attendance/"]):not([src*="/Comment/"]):not([src*="/hgem.php?"]):not([src*="/o/"]):not([src*="/v.php?"]):not([src*="/stream/getPlayer/"]):not([src*="/play.html?"]):not([id="captcha-recaptcha"]):not([src*="cafe.naver.com"]):not([src*="/dkaptcha/"]):not([src*="/vv/"]):not([src*="/captcha/"]):not([src*="follow"]):not([src*="onet.php"]):not([src*="avatar"]):not([src*="/board/"]):not([src*="sign"]):not([src*="fmkorea.com/files/attach/"]):not([src*="/wpsview?"]):not([src*="/v3"]):not([src*="extension"]):not([src*="/hls/"]):not([src*="review"]):not([src*="/v1/Yl/player/"]):not([src*="/?v="]):not([src*="/player.html?src="]):not([src*="moviesapi.to/"]):not([src*="/v1/"]):not([src*="jav.guru"]):not([src*="n1mwq.org"]):not([src*="/embed-"]):not([src*="/videoembed/"]):not([src*="/smilegate/index-list"]):not([src*="videodara.shop"]):not([src*="video.twimg.com"]):not([src*="myfans.jp"]):not([src*="chart"]):not([src*="19wiki1-com"]):not([src*="index.html?"]):not([src*="newsfield.net"])
 
 !
 !
@@ -9739,8 +9756,9 @@ f4scdn.com#@#[class*="_ad" i]:not(body):not(html):not(main):not([class*="_ads" i
 ! https://vlxxtv.net/ - bad- 제외
 ! https://www.fomos.kr/ - class="broad-pick-main-body"
 ! https://www.시그널알리미.kr/  https://www.signalalarmy.kr/ - class="jXK9ad-SmKAyb"
+! https://kosnas.com/ - :not([class*="lead-" i])
 ! - 일부 사이트에서 문제가 발생할 수 잇으므로 주의 필요
-##[class*="ad-" i]:not(body):not(html):not(main):not([class*="-ad-" i]):not([class^="ad-" i]):not([class*="head-" i]):not([class*="load-" i]):not([class*="read-" i]):not([class*="ad-placement" i]):not([class*="pad-" i]):not([class*="sad-count" i]):not([class*="bad-" i]):not([class*="broad-" i]):not([class="jXK9ad-SmKAyb"])
+##[class*="ad-" i]:not(body):not(html):not(main):not([class*="-ad-" i]):not([class^="ad-" i]):not([class*="head-" i]):not([class*="load-" i]):not([class*="read-" i]):not([class*="ad-placement" i]):not([class*="pad-" i]):not([class*="sad-count" i]):not([class*="bad-" i]):not([class*="broad-" i]):not([class="jXK9ad-SmKAyb"]):not([class*="lead-" i])
 !
 !
 !
