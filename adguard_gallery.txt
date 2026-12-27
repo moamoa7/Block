@@ -1,7 +1,7 @@
 ! Title: 애드가드 갤러리 필터
 ! Description: AdGuard, uBlock Origin, wBlock, Unicorn Pro, Brave Shields의 오차단 및 남은 광고와 안티 애드블록을 해결합니다.
-! Version: 2026.12.27.1
-! TimeUpdated: 2026-12-27T11:36:27+00:00
+! Version: 2026.12.28.0
+! TimeUpdated: 2026-12-27T15:08:33+00:00
 ! Expires: 6 hours (update frequency)
 ! Homepage: https://m.dcinside.com/gallog/cent8649
 
@@ -95,6 +95,7 @@ bobaedream.co.kr##div.content.community > div[style$="height:100px;"]:has([id^="
 boutique.chosun.com###bo_main_modalWrap
 buly.kr##.coupang_banner
 bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
+bunny-video.com##+js(set, TVP_CONFIG.promo, undefined)
 coinpan.com##li:has(> span.wgp_ad)
 coinpan.com##li:has(ins.adsbygoogle)
 coinpan.com##p > strong > span:has-text(AD):upward(p)
