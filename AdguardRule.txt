@@ -4,7 +4,7 @@
 ! Title: AdguardRule
 ! Description: Personal Adguard Bad List
 ! Homepage: https://github.com/moamoa7/Block
-! Version: 20261220
+! Version: 20270101
 !
 !
 !!! 애드가드 오류 및 앱 관련 내용만 작성
@@ -12,6 +12,7 @@
 !
 !
 @@*$app=com.kt.ktauth,stealth=dpi
+@@*$stealth,domain=accounts.google.com
 !
 !
 @@*capital.$stealth=dpi
@@ -29,13 +30,14 @@
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:pdf|phone|info|tech|monitor|office|text|style|issue)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:savings|cruit|event|talent|energy|test|check|scan|jeju)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:skype|bing|edge|note|weve|update|drv|ident|azure|xbox)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
-@@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:smart|vertif|cloud|remote|motor|mobility|think|fine|here)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
+@@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:smart|vertif|cloud|remote|motor|mobility|think|fine|here|music)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi 
 @@/^https?:\/\/(?:[a-z]+\.)*[a-z]*(?:tele|news|pass|econom|biz|member|shop|mall|univ|mae)[a-z]*(?:\.[a-z]+)+(?:[\/?#]|$)/$stealth=dpi
 @@/^https?:\/\/(?:[a-z]+\.)*ssg[a-z]*\.com(?:[\/?#]|$)/$stealth=dpi
-@@/^https?:\/\/([a-z0-9-]+\.)*(inicis|kginicis|kcp|nicepay|nicepayments|tosspayments|toss|kakaopay|payco|danal|danalpay|mobilians|settlebank|hectofinancial|smartropay|eximbay|samsungpay|iamport|portone|niceid|checkplus|kmcert|mobile-ok|siren24|koscom|kftc|signgate|yessign|kisa|tsign|dcert|crosscert|cert|paypal|stripe|adyen|braintreegateway|checkout|squareup|klarna|alipay|alipayplus|unionpay|unionpayintl|visa|mastercard|jcb|cardinalcommerce|paddle)\.(com|net|io|co|kr|co\.kr|or\.kr|im|co\.jp)(:\d+)?(\/|\?|#|$)/$stealth=dpi
+@@/^https?:\/\/([a-z0-9-]+\.)*(inicis|kginicis|kcp|danal|mobilians|eximbay|iamport|portone|niceid|kmcert|mobile-ok|siren24|koscom|kftc|kisa|tsign|cert|stripe|adyen|braintreegateway|squareup|klarna|visa|jcb|cardinalcommerce|paddle)\.(com|net|io|co|kr|co\.kr|or\.kr|im|co\.jp)(:\d+)?(\/|\?|#|$)/$stealth=dpi
 @@||192.168.$stealth=dpi
 @@||adot.ai^$stealth=dpi
 @@||algumon.com^$stealth=push
+@@||apple*.$stealth
 @@||arca.live^$stealth=push
 @@||cj*.$stealth=dpi
 @@||claude.ai^$stealth=push
@@ -89,6 +91,7 @@
 @@||smartstore.naver.com^$stealth
 @@||sofrano.com^$stealth=dpi
 @@||sooplive.com^$stealth=dpi|push
+@@||svrforum.com^$stealth=push
 @@||termeden.com^$stealth=dpi
 @@||ticket*.$stealth
 @@||toss*.$stealth=dpi
